@@ -1,5 +1,409 @@
 [
  {
+  "id": "kkeujeok",
+  "title": "끄적이와 또리",
+  "desc": "아이가 크레파스와 연필로 끄적끄적 그린 강아지빵 끄적이와 구름병아리 또리. 어른과 아이 모두에게 건네는 다정한 한마디.",
+  "style": "아이 크레파스·연필 낙서체 · 카카오 규격 WebP",
+  "anim": [
+   {
+    "file": "series/kkeujeok/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kkeujeok/anim/02.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/kkeujeok/anim/03.webp",
+    "name": "오늘도 잘했어"
+   },
+   {
+    "file": "series/kkeujeok/anim/04.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/kkeujeok/anim/05.webp",
+    "name": "천천히 해도 돼"
+   },
+   {
+    "file": "series/kkeujeok/anim/06.webp",
+    "name": "넌 소중해"
+   },
+   {
+    "file": "series/kkeujeok/anim/07.webp",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/kkeujeok/anim/08.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kkeujeok/anim/09.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kkeujeok/anim/10.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/kkeujeok/anim/11.webp",
+    "name": "할 수 있어"
+   },
+   {
+    "file": "series/kkeujeok/anim/12.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kkeujeok/anim/13.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/kkeujeok/anim/14.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/kkeujeok/anim/15.webp",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/kkeujeok/anim/16.webp",
+    "name": "배불러"
+   },
+   {
+    "file": "series/kkeujeok/anim/17.webp",
+    "name": "뭐해"
+   },
+   {
+    "file": "series/kkeujeok/anim/18.webp",
+    "name": "응!"
+   },
+   {
+    "file": "series/kkeujeok/anim/19.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kkeujeok/anim/20.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kkeujeok/anim/21.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kkeujeok/anim/22.webp",
+    "name": "메롱"
+   },
+   {
+    "file": "series/kkeujeok/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kkeujeok/anim/24.webp",
+    "name": "잘자"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kkeujeok/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kkeujeok/still/02.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/kkeujeok/still/03.png",
+    "name": "오늘도 잘했어"
+   },
+   {
+    "file": "series/kkeujeok/still/04.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/kkeujeok/still/05.png",
+    "name": "천천히 해도 돼"
+   },
+   {
+    "file": "series/kkeujeok/still/06.png",
+    "name": "넌 소중해"
+   },
+   {
+    "file": "series/kkeujeok/still/07.png",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/kkeujeok/still/08.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kkeujeok/still/09.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kkeujeok/still/10.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/kkeujeok/still/11.png",
+    "name": "할 수 있어"
+   },
+   {
+    "file": "series/kkeujeok/still/12.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kkeujeok/still/13.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/kkeujeok/still/14.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/kkeujeok/still/15.png",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/kkeujeok/still/16.png",
+    "name": "배불러"
+   },
+   {
+    "file": "series/kkeujeok/still/17.png",
+    "name": "뭐해"
+   },
+   {
+    "file": "series/kkeujeok/still/18.png",
+    "name": "응!"
+   },
+   {
+    "file": "series/kkeujeok/still/19.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kkeujeok/still/20.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kkeujeok/still/21.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kkeujeok/still/22.png",
+    "name": "메롱"
+   },
+   {
+    "file": "series/kkeujeok/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kkeujeok/still/24.png",
+    "name": "잘자"
+   }
+  ]
+ },
+ {
+  "id": "wakppu",
+  "title": "와삭이와 쭈욱이",
+  "desc": "와그작 깨지는 왁뿌볼 와삭이와 쭈욱 늘어나는 슬라임 쭈욱이. 스트레스는 와그작, 마음은 말랑하게.",
+  "style": "파스텔 키링풍 · 왁뿌/슬라임 · 카카오 규격 WebP",
+  "anim": [
+   {
+    "file": "series/wakppu/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/wakppu/anim/02.webp",
+    "name": "스트레스 와그작!"
+   },
+   {
+    "file": "series/wakppu/anim/03.webp",
+    "name": "톡 깨버려"
+   },
+   {
+    "file": "series/wakppu/anim/04.webp",
+    "name": "속은 말랑해"
+   },
+   {
+    "file": "series/wakppu/anim/05.webp",
+    "name": "괜찮아 다 깨져도 돼"
+   },
+   {
+    "file": "series/wakppu/anim/06.webp",
+    "name": "쭈욱~ 늘어지는 중"
+   },
+   {
+    "file": "series/wakppu/anim/07.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/wakppu/anim/08.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/wakppu/anim/09.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/wakppu/anim/10.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/wakppu/anim/11.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/wakppu/anim/12.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/wakppu/anim/13.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/wakppu/anim/14.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/wakppu/anim/15.webp",
+    "name": "맛있겠다"
+   },
+   {
+    "file": "series/wakppu/anim/16.webp",
+    "name": "빠작!"
+   },
+   {
+    "file": "series/wakppu/anim/17.webp",
+    "name": "멍~"
+   },
+   {
+    "file": "series/wakppu/anim/18.webp",
+    "name": "충전 중"
+   },
+   {
+    "file": "series/wakppu/anim/19.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/wakppu/anim/20.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/wakppu/anim/21.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/wakppu/anim/22.webp",
+    "name": "다 잘될 거야"
+   },
+   {
+    "file": "series/wakppu/anim/23.webp",
+    "name": "오늘도 수고했어"
+   },
+   {
+    "file": "series/wakppu/anim/24.webp",
+    "name": "잘자"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/wakppu/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/wakppu/still/02.png",
+    "name": "스트레스 와그작!"
+   },
+   {
+    "file": "series/wakppu/still/03.png",
+    "name": "톡 깨버려"
+   },
+   {
+    "file": "series/wakppu/still/04.png",
+    "name": "속은 말랑해"
+   },
+   {
+    "file": "series/wakppu/still/05.png",
+    "name": "괜찮아 다 깨져도 돼"
+   },
+   {
+    "file": "series/wakppu/still/06.png",
+    "name": "쭈욱~ 늘어지는 중"
+   },
+   {
+    "file": "series/wakppu/still/07.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/wakppu/still/08.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/wakppu/still/09.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/wakppu/still/10.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/wakppu/still/11.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/wakppu/still/12.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/wakppu/still/13.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/wakppu/still/14.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/wakppu/still/15.png",
+    "name": "맛있겠다"
+   },
+   {
+    "file": "series/wakppu/still/16.png",
+    "name": "빠작!"
+   },
+   {
+    "file": "series/wakppu/still/17.png",
+    "name": "멍~"
+   },
+   {
+    "file": "series/wakppu/still/18.png",
+    "name": "충전 중"
+   },
+   {
+    "file": "series/wakppu/still/19.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/wakppu/still/20.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/wakppu/still/21.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/wakppu/still/22.png",
+    "name": "다 잘될 거야"
+   },
+   {
+    "file": "series/wakppu/still/23.png",
+    "name": "오늘도 수고했어"
+   },
+   {
+    "file": "series/wakppu/still/24.png",
+    "name": "잘자"
+   }
+  ]
+ },
+ {
   "id": "somdal",
   "title": "솜달이와 몽돌",
   "desc": "아기 수달 솜달이와 단짝 조약돌 몽돌. 어른과 아이 모두에게 건네는 다정한 위로와 응원.",
