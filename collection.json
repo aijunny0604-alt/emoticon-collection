@@ -1,5 +1,207 @@
 [
  {
+  "id": "somdal",
+  "title": "솜달이와 몽돌",
+  "desc": "아기 수달 솜달이와 단짝 조약돌 몽돌. 어른과 아이 모두에게 건네는 다정한 위로와 응원.",
+  "style": "그림책 색연필 · 아기 동물 · 카카오 규격 WebP",
+  "anim": [
+   {
+    "file": "series/somdal/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/somdal/anim/02.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/somdal/anim/03.webp",
+    "name": "오늘도 잘했어"
+   },
+   {
+    "file": "series/somdal/anim/04.webp",
+    "name": "괜찮아 괜찮아"
+   },
+   {
+    "file": "series/somdal/anim/05.webp",
+    "name": "천천히 해도 돼"
+   },
+   {
+    "file": "series/somdal/anim/06.webp",
+    "name": "넌 소중해"
+   },
+   {
+    "file": "series/somdal/anim/07.webp",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/somdal/anim/08.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/somdal/anim/09.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/somdal/anim/10.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/somdal/anim/11.webp",
+    "name": "할 수 있어"
+   },
+   {
+    "file": "series/somdal/anim/12.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/somdal/anim/13.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/somdal/anim/14.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/somdal/anim/15.webp",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/somdal/anim/16.webp",
+    "name": "배불러"
+   },
+   {
+    "file": "series/somdal/anim/17.webp",
+    "name": "쉬어가자"
+   },
+   {
+    "file": "series/somdal/anim/18.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/somdal/anim/19.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/somdal/anim/20.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/somdal/anim/21.webp",
+    "name": "다 잘될 거야"
+   },
+   {
+    "file": "series/somdal/anim/22.webp",
+    "name": "웃어봐"
+   },
+   {
+    "file": "series/somdal/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/somdal/anim/24.webp",
+    "name": "잘자"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/somdal/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/somdal/still/02.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/somdal/still/03.png",
+    "name": "오늘도 잘했어"
+   },
+   {
+    "file": "series/somdal/still/04.png",
+    "name": "괜찮아 괜찮아"
+   },
+   {
+    "file": "series/somdal/still/05.png",
+    "name": "천천히 해도 돼"
+   },
+   {
+    "file": "series/somdal/still/06.png",
+    "name": "넌 소중해"
+   },
+   {
+    "file": "series/somdal/still/07.png",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/somdal/still/08.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/somdal/still/09.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/somdal/still/10.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/somdal/still/11.png",
+    "name": "할 수 있어"
+   },
+   {
+    "file": "series/somdal/still/12.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/somdal/still/13.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/somdal/still/14.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/somdal/still/15.png",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/somdal/still/16.png",
+    "name": "배불러"
+   },
+   {
+    "file": "series/somdal/still/17.png",
+    "name": "쉬어가자"
+   },
+   {
+    "file": "series/somdal/still/18.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/somdal/still/19.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/somdal/still/20.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/somdal/still/21.png",
+    "name": "다 잘될 거야"
+   },
+   {
+    "file": "series/somdal/still/22.png",
+    "name": "웃어봐"
+   },
+   {
+    "file": "series/somdal/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/somdal/still/24.png",
+    "name": "잘자"
+   }
+  ]
+ },
+ {
   "id": "malkang",
   "title": "말캉이",
   "desc": "어른들의 힐링 이모티콘. 말랑한 젤리 슬라임이 오늘도 수고한 당신을 토닥여줘요.",
