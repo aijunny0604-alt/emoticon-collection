@@ -1,5 +1,614 @@
 [
  {
+  "id": "bposong27",
+  "title": "뽀송이 2027 양띠 새해",
+  "desc": "2027년 정미년은 양띠 해! 아기 양 뽀송이가 연말·새해 인사를 건네요. 눈, 폭죽, 꽃가루가 흩날려요.",
+  "style": "수채화 · 시즌 한정 · 눈/폭죽 효과",
+  "anim": [
+   {
+    "file": "series/bposong27/anim/01.webp",
+    "name": "따뜻한 연말 보내"
+   },
+   {
+    "file": "series/bposong27/anim/02.webp",
+    "name": "올해도 고생 많았어"
+   },
+   {
+    "file": "series/bposong27/anim/03.webp",
+    "name": "새해엔 대박 나자"
+   },
+   {
+    "file": "series/bposong27/anim/04.webp",
+    "name": "소원 빌었어?"
+   },
+   {
+    "file": "series/bposong27/anim/05.webp",
+    "name": "연휴엔 푹 쉬어"
+   },
+   {
+    "file": "series/bposong27/anim/06.webp",
+    "name": "새해 첫 해돋이"
+   },
+   {
+    "file": "series/bposong27/anim/07.webp",
+    "name": "떡국 먹었어?"
+   },
+   {
+    "file": "series/bposong27/anim/08.webp",
+    "name": "한 해 고마웠어"
+   },
+   {
+    "file": "series/bposong27/anim/09.webp",
+    "name": "2027 화이팅"
+   },
+   {
+    "file": "series/bposong27/anim/10.webp",
+    "name": "새해 첫 포옹"
+   },
+   {
+    "file": "series/bposong27/anim/11.webp",
+    "name": "눈 오는 날 산책"
+   },
+   {
+    "file": "series/bposong27/anim/12.webp",
+    "name": "꽃길만 걷자 2027"
+   },
+   {
+    "file": "series/bposong27/anim/13.webp",
+    "name": "메리 크리스마스"
+   },
+   {
+    "file": "series/bposong27/anim/14.webp",
+    "name": "행복한 새해"
+   },
+   {
+    "file": "series/bposong27/anim/15.webp",
+    "name": "서운한 건 잊자"
+   },
+   {
+    "file": "series/bposong27/anim/16.webp",
+    "name": "카운트다운 중"
+   },
+   {
+    "file": "series/bposong27/anim/17.webp",
+    "name": "눈 와요"
+   },
+   {
+    "file": "series/bposong27/anim/18.webp",
+    "name": "감기 조심해"
+   },
+   {
+    "file": "series/bposong27/anim/19.webp",
+    "name": "올해 마지막 밤"
+   },
+   {
+    "file": "series/bposong27/anim/20.webp",
+    "name": "해피 뉴 이어"
+   },
+   {
+    "file": "series/bposong27/anim/21.webp",
+    "name": "천천히 가도 괜찮아"
+   },
+   {
+    "file": "series/bposong27/anim/22.webp",
+    "name": "새해 복 많이 받아"
+   },
+   {
+    "file": "series/bposong27/anim/23.webp",
+    "name": "선물 고마워"
+   },
+   {
+    "file": "series/bposong27/anim/24.webp",
+    "name": "내년에 또 봐"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/bposong27/still/01.png",
+    "name": "따뜻한 연말 보내"
+   },
+   {
+    "file": "series/bposong27/still/02.png",
+    "name": "올해도 고생 많았어"
+   },
+   {
+    "file": "series/bposong27/still/03.png",
+    "name": "새해엔 대박 나자"
+   },
+   {
+    "file": "series/bposong27/still/04.png",
+    "name": "소원 빌었어?"
+   },
+   {
+    "file": "series/bposong27/still/05.png",
+    "name": "연휴엔 푹 쉬어"
+   },
+   {
+    "file": "series/bposong27/still/06.png",
+    "name": "새해 첫 해돋이"
+   },
+   {
+    "file": "series/bposong27/still/07.png",
+    "name": "떡국 먹었어?"
+   },
+   {
+    "file": "series/bposong27/still/08.png",
+    "name": "한 해 고마웠어"
+   },
+   {
+    "file": "series/bposong27/still/09.png",
+    "name": "2027 화이팅"
+   },
+   {
+    "file": "series/bposong27/still/10.png",
+    "name": "새해 첫 포옹"
+   },
+   {
+    "file": "series/bposong27/still/11.png",
+    "name": "눈 오는 날 산책"
+   },
+   {
+    "file": "series/bposong27/still/12.png",
+    "name": "꽃길만 걷자 2027"
+   },
+   {
+    "file": "series/bposong27/still/13.png",
+    "name": "메리 크리스마스"
+   },
+   {
+    "file": "series/bposong27/still/14.png",
+    "name": "행복한 새해"
+   },
+   {
+    "file": "series/bposong27/still/15.png",
+    "name": "서운한 건 잊자"
+   },
+   {
+    "file": "series/bposong27/still/16.png",
+    "name": "카운트다운 중"
+   },
+   {
+    "file": "series/bposong27/still/17.png",
+    "name": "눈 와요"
+   },
+   {
+    "file": "series/bposong27/still/18.png",
+    "name": "감기 조심해"
+   },
+   {
+    "file": "series/bposong27/still/19.png",
+    "name": "올해 마지막 밤"
+   },
+   {
+    "file": "series/bposong27/still/20.png",
+    "name": "해피 뉴 이어"
+   },
+   {
+    "file": "series/bposong27/still/21.png",
+    "name": "천천히 가도 괜찮아"
+   },
+   {
+    "file": "series/bposong27/still/22.png",
+    "name": "새해 복 많이 받아"
+   },
+   {
+    "file": "series/bposong27/still/23.png",
+    "name": "선물 고마워"
+   },
+   {
+    "file": "series/bposong27/still/24.png",
+    "name": "내년에 또 봐"
+   }
+  ],
+  "messengers": "downloads/messengers/bposong27-messengers.zip"
+ },
+ {
+  "id": "nureong",
+  "title": "누렁콩",
+  "desc": "긴 얼굴로 슬쩍 약 올리는 시골 누렁이 누렁콩. 친구한테 장난칠 때 딱이에요. 사각사각 낙서 떨림 애니메이션.",
+  "style": "시골 누렁이 · 약올리기 · 펜 낙서 떨림",
+  "anim": [
+   {
+    "file": "series/nureong/anim/01.webp",
+    "name": "어쩔"
+   },
+   {
+    "file": "series/nureong/anim/02.webp",
+    "name": "저쩔"
+   },
+   {
+    "file": "series/nureong/anim/03.webp",
+    "name": "킹받쥬?"
+   },
+   {
+    "file": "series/nureong/anim/04.webp",
+    "name": "부럽지롱"
+   },
+   {
+    "file": "series/nureong/anim/05.webp",
+    "name": "응~ 아니야~"
+   },
+   {
+    "file": "series/nureong/anim/06.webp",
+    "name": "메롱메롱"
+   },
+   {
+    "file": "series/nureong/anim/07.webp",
+    "name": "안 알려줌"
+   },
+   {
+    "file": "series/nureong/anim/08.webp",
+    "name": "그래서 뭐?"
+   },
+   {
+    "file": "series/nureong/anim/09.webp",
+    "name": "나만 쉴 거야"
+   },
+   {
+    "file": "series/nureong/anim/10.webp",
+    "name": "졌지?"
+   },
+   {
+    "file": "series/nureong/anim/11.webp",
+    "name": "약 오르지?"
+   },
+   {
+    "file": "series/nureong/anim/12.webp",
+    "name": "못 들은 척"
+   },
+   {
+    "file": "series/nureong/anim/13.webp",
+    "name": "몰?루~"
+   },
+   {
+    "file": "series/nureong/anim/14.webp",
+    "name": "오~ 그랬구나~"
+   },
+   {
+    "file": "series/nureong/anim/15.webp",
+    "name": "퇴근 먼저 함"
+   },
+   {
+    "file": "series/nureong/anim/16.webp",
+    "name": "뿡"
+   },
+   {
+    "file": "series/nureong/anim/17.webp",
+    "name": "내 맘이지"
+   },
+   {
+    "file": "series/nureong/anim/18.webp",
+    "name": "잡아봐라~"
+   },
+   {
+    "file": "series/nureong/anim/19.webp",
+    "name": "에베베"
+   },
+   {
+    "file": "series/nureong/anim/20.webp",
+    "name": "안 들림~"
+   },
+   {
+    "file": "series/nureong/anim/21.webp",
+    "name": "칭찬해줘"
+   },
+   {
+    "file": "series/nureong/anim/22.webp",
+    "name": "헤헷 실수"
+   },
+   {
+    "file": "series/nureong/anim/23.webp",
+    "name": "꼬리 살랑"
+   },
+   {
+    "file": "series/nureong/anim/24.webp",
+    "name": "멍!"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/nureong/still/01.png",
+    "name": "어쩔"
+   },
+   {
+    "file": "series/nureong/still/02.png",
+    "name": "저쩔"
+   },
+   {
+    "file": "series/nureong/still/03.png",
+    "name": "킹받쥬?"
+   },
+   {
+    "file": "series/nureong/still/04.png",
+    "name": "부럽지롱"
+   },
+   {
+    "file": "series/nureong/still/05.png",
+    "name": "응~ 아니야~"
+   },
+   {
+    "file": "series/nureong/still/06.png",
+    "name": "메롱메롱"
+   },
+   {
+    "file": "series/nureong/still/07.png",
+    "name": "안 알려줌"
+   },
+   {
+    "file": "series/nureong/still/08.png",
+    "name": "그래서 뭐?"
+   },
+   {
+    "file": "series/nureong/still/09.png",
+    "name": "나만 쉴 거야"
+   },
+   {
+    "file": "series/nureong/still/10.png",
+    "name": "졌지?"
+   },
+   {
+    "file": "series/nureong/still/11.png",
+    "name": "약 오르지?"
+   },
+   {
+    "file": "series/nureong/still/12.png",
+    "name": "못 들은 척"
+   },
+   {
+    "file": "series/nureong/still/13.png",
+    "name": "몰?루~"
+   },
+   {
+    "file": "series/nureong/still/14.png",
+    "name": "오~ 그랬구나~"
+   },
+   {
+    "file": "series/nureong/still/15.png",
+    "name": "퇴근 먼저 함"
+   },
+   {
+    "file": "series/nureong/still/16.png",
+    "name": "뿡"
+   },
+   {
+    "file": "series/nureong/still/17.png",
+    "name": "내 맘이지"
+   },
+   {
+    "file": "series/nureong/still/18.png",
+    "name": "잡아봐라~"
+   },
+   {
+    "file": "series/nureong/still/19.png",
+    "name": "에베베"
+   },
+   {
+    "file": "series/nureong/still/20.png",
+    "name": "안 들림~"
+   },
+   {
+    "file": "series/nureong/still/21.png",
+    "name": "칭찬해줘"
+   },
+   {
+    "file": "series/nureong/still/22.png",
+    "name": "헤헷 실수"
+   },
+   {
+    "file": "series/nureong/still/23.png",
+    "name": "꼬리 살랑"
+   },
+   {
+    "file": "series/nureong/still/24.png",
+    "name": "멍!"
+   }
+  ],
+  "messengers": "downloads/messengers/nureong-messengers.zip"
+ },
+ {
+  "id": "kkk",
+  "title": "웃음 글씨콘",
+  "desc": "캐릭터 없이 글씨만으로 웃는 글씨 이모티콘. ㅋ 하나부터 숨 못 쉬는 웃음까지 24가지 웃음을 24가지 폰트와 움직임으로.",
+  "style": "텍스트 이모티콘 · 24가지 폰트 · 웃음 모음",
+  "anim": [
+   {
+    "file": "series/kkk/anim/01.webp",
+    "name": "ㅋ"
+   },
+   {
+    "file": "series/kkk/anim/02.webp",
+    "name": "ㅋㅋ"
+   },
+   {
+    "file": "series/kkk/anim/03.webp",
+    "name": "ㅋㅋㅋㅋㅋ"
+   },
+   {
+    "file": "series/kkk/anim/04.webp",
+    "name": "ㅋㅋㅋㅋㅋ ㅋㅋㅋㅋㅋ"
+   },
+   {
+    "file": "series/kkk/anim/05.webp",
+    "name": "ㅎㅎ"
+   },
+   {
+    "file": "series/kkk/anim/06.webp",
+    "name": "ㅎㅎㅎ"
+   },
+   {
+    "file": "series/kkk/anim/07.webp",
+    "name": "흐흐"
+   },
+   {
+    "file": "series/kkk/anim/08.webp",
+    "name": "히히"
+   },
+   {
+    "file": "series/kkk/anim/09.webp",
+    "name": "헤헤"
+   },
+   {
+    "file": "series/kkk/anim/10.webp",
+    "name": "크크"
+   },
+   {
+    "file": "series/kkk/anim/11.webp",
+    "name": "킥킥"
+   },
+   {
+    "file": "series/kkk/anim/12.webp",
+    "name": "큭"
+   },
+   {
+    "file": "series/kkk/anim/13.webp",
+    "name": "풉"
+   },
+   {
+    "file": "series/kkk/anim/14.webp",
+    "name": "푸하하"
+   },
+   {
+    "file": "series/kkk/anim/15.webp",
+    "name": "깔깔"
+   },
+   {
+    "file": "series/kkk/anim/16.webp",
+    "name": "낄낄"
+   },
+   {
+    "file": "series/kkk/anim/17.webp",
+    "name": "끅끅"
+   },
+   {
+    "file": "series/kkk/anim/18.webp",
+    "name": "ㅋㅋ 미쳤다"
+   },
+   {
+    "file": "series/kkk/anim/19.webp",
+    "name": "웃겨 죽겠네"
+   },
+   {
+    "file": "series/kkk/anim/20.webp",
+    "name": "배꼽 빠짐"
+   },
+   {
+    "file": "series/kkk/anim/21.webp",
+    "name": "숨 못 쉼"
+   },
+   {
+    "file": "series/kkk/anim/22.webp",
+    "name": "빵 터짐"
+   },
+   {
+    "file": "series/kkk/anim/23.webp",
+    "name": "하하하하"
+   },
+   {
+    "file": "series/kkk/anim/24.webp",
+    "name": "ㅋ 그만해"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kkk/still/01.png",
+    "name": "ㅋ"
+   },
+   {
+    "file": "series/kkk/still/02.png",
+    "name": "ㅋㅋ"
+   },
+   {
+    "file": "series/kkk/still/03.png",
+    "name": "ㅋㅋㅋㅋㅋ"
+   },
+   {
+    "file": "series/kkk/still/04.png",
+    "name": "ㅋㅋㅋㅋㅋ ㅋㅋㅋㅋㅋ"
+   },
+   {
+    "file": "series/kkk/still/05.png",
+    "name": "ㅎㅎ"
+   },
+   {
+    "file": "series/kkk/still/06.png",
+    "name": "ㅎㅎㅎ"
+   },
+   {
+    "file": "series/kkk/still/07.png",
+    "name": "흐흐"
+   },
+   {
+    "file": "series/kkk/still/08.png",
+    "name": "히히"
+   },
+   {
+    "file": "series/kkk/still/09.png",
+    "name": "헤헤"
+   },
+   {
+    "file": "series/kkk/still/10.png",
+    "name": "크크"
+   },
+   {
+    "file": "series/kkk/still/11.png",
+    "name": "킥킥"
+   },
+   {
+    "file": "series/kkk/still/12.png",
+    "name": "큭"
+   },
+   {
+    "file": "series/kkk/still/13.png",
+    "name": "풉"
+   },
+   {
+    "file": "series/kkk/still/14.png",
+    "name": "푸하하"
+   },
+   {
+    "file": "series/kkk/still/15.png",
+    "name": "깔깔"
+   },
+   {
+    "file": "series/kkk/still/16.png",
+    "name": "낄낄"
+   },
+   {
+    "file": "series/kkk/still/17.png",
+    "name": "끅끅"
+   },
+   {
+    "file": "series/kkk/still/18.png",
+    "name": "ㅋㅋ 미쳤다"
+   },
+   {
+    "file": "series/kkk/still/19.png",
+    "name": "웃겨 죽겠네"
+   },
+   {
+    "file": "series/kkk/still/20.png",
+    "name": "배꼽 빠짐"
+   },
+   {
+    "file": "series/kkk/still/21.png",
+    "name": "숨 못 쉼"
+   },
+   {
+    "file": "series/kkk/still/22.png",
+    "name": "빵 터짐"
+   },
+   {
+    "file": "series/kkk/still/23.png",
+    "name": "하하하하"
+   },
+   {
+    "file": "series/kkk/still/24.png",
+    "name": "ㅋ 그만해"
+   }
+  ],
+  "messengers": "downloads/messengers/kkk-messengers.zip"
+ },
+ {
   "id": "jjondeuk",
   "title": "쫀득이",
   "desc": "말랑 쫀득한 젤리 토끼 쫀득이. 달콤한 사탕 글씨로 기분을 달달하게 전해요.",
