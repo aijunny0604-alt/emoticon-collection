@@ -1,5 +1,892 @@
 [
  {
+  "id": "jjondeuk",
+  "title": "쫀득이",
+  "desc": "말랑 쫀득한 젤리 토끼 쫀득이. 달콤한 사탕 글씨로 기분을 달달하게 전해요.",
+  "style": "3D 젤리 · 글로시 캔디 글씨 · LINE 인기 토끼 테마",
+  "anim": [
+   {
+    "file": "series/jjondeuk/anim/01.webp",
+    "name": "달달해"
+   },
+   {
+    "file": "series/jjondeuk/anim/02.webp",
+    "name": "쫀득쫀득"
+   },
+   {
+    "file": "series/jjondeuk/anim/03.webp",
+    "name": "기분 최고"
+   },
+   {
+    "file": "series/jjondeuk/anim/04.webp",
+    "name": "말랑해졌어"
+   },
+   {
+    "file": "series/jjondeuk/anim/05.webp",
+    "name": "녹는다..."
+   },
+   {
+    "file": "series/jjondeuk/anim/06.webp",
+    "name": "하이!"
+   },
+   {
+    "file": "series/jjondeuk/anim/07.webp",
+    "name": "고마워용"
+   },
+   {
+    "file": "series/jjondeuk/anim/08.webp",
+    "name": "뿌듯"
+   },
+   {
+    "file": "series/jjondeuk/anim/09.webp",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/jjondeuk/anim/10.webp",
+    "name": "꿀맛"
+   },
+   {
+    "file": "series/jjondeuk/anim/11.webp",
+    "name": "행복 충전"
+   },
+   {
+    "file": "series/jjondeuk/anim/12.webp",
+    "name": "사르르"
+   },
+   {
+    "file": "series/jjondeuk/anim/13.webp",
+    "name": "팡팡!"
+   },
+   {
+    "file": "series/jjondeuk/anim/14.webp",
+    "name": "뭐야 귀여워"
+   },
+   {
+    "file": "series/jjondeuk/anim/15.webp",
+    "name": "오구오구"
+   },
+   {
+    "file": "series/jjondeuk/anim/16.webp",
+    "name": "반짝반짝"
+   },
+   {
+    "file": "series/jjondeuk/anim/17.webp",
+    "name": "츄릅"
+   },
+   {
+    "file": "series/jjondeuk/anim/18.webp",
+    "name": "말랑 펀치!"
+   },
+   {
+    "file": "series/jjondeuk/anim/19.webp",
+    "name": "미워잉"
+   },
+   {
+    "file": "series/jjondeuk/anim/20.webp",
+    "name": "졸귀"
+   },
+   {
+    "file": "series/jjondeuk/anim/21.webp",
+    "name": "짜잔"
+   },
+   {
+    "file": "series/jjondeuk/anim/22.webp",
+    "name": "응원해"
+   },
+   {
+    "file": "series/jjondeuk/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/jjondeuk/anim/24.webp",
+    "name": "녕!"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/jjondeuk/still/01.png",
+    "name": "달달해"
+   },
+   {
+    "file": "series/jjondeuk/still/02.png",
+    "name": "쫀득쫀득"
+   },
+   {
+    "file": "series/jjondeuk/still/03.png",
+    "name": "기분 최고"
+   },
+   {
+    "file": "series/jjondeuk/still/04.png",
+    "name": "말랑해졌어"
+   },
+   {
+    "file": "series/jjondeuk/still/05.png",
+    "name": "녹는다..."
+   },
+   {
+    "file": "series/jjondeuk/still/06.png",
+    "name": "하이!"
+   },
+   {
+    "file": "series/jjondeuk/still/07.png",
+    "name": "고마워용"
+   },
+   {
+    "file": "series/jjondeuk/still/08.png",
+    "name": "뿌듯"
+   },
+   {
+    "file": "series/jjondeuk/still/09.png",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/jjondeuk/still/10.png",
+    "name": "꿀맛"
+   },
+   {
+    "file": "series/jjondeuk/still/11.png",
+    "name": "행복 충전"
+   },
+   {
+    "file": "series/jjondeuk/still/12.png",
+    "name": "사르르"
+   },
+   {
+    "file": "series/jjondeuk/still/13.png",
+    "name": "팡팡!"
+   },
+   {
+    "file": "series/jjondeuk/still/14.png",
+    "name": "뭐야 귀여워"
+   },
+   {
+    "file": "series/jjondeuk/still/15.png",
+    "name": "오구오구"
+   },
+   {
+    "file": "series/jjondeuk/still/16.png",
+    "name": "반짝반짝"
+   },
+   {
+    "file": "series/jjondeuk/still/17.png",
+    "name": "츄릅"
+   },
+   {
+    "file": "series/jjondeuk/still/18.png",
+    "name": "말랑 펀치!"
+   },
+   {
+    "file": "series/jjondeuk/still/19.png",
+    "name": "미워잉"
+   },
+   {
+    "file": "series/jjondeuk/still/20.png",
+    "name": "졸귀"
+   },
+   {
+    "file": "series/jjondeuk/still/21.png",
+    "name": "짜잔"
+   },
+   {
+    "file": "series/jjondeuk/still/22.png",
+    "name": "응원해"
+   },
+   {
+    "file": "series/jjondeuk/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/jjondeuk/still/24.png",
+    "name": "녕!"
+   }
+  ],
+  "messengers": "downloads/messengers/jjondeuk-messengers.zip"
+ },
+ {
+  "id": "meokbo",
+  "title": "먹보 판다 (미니 8종)",
+  "desc": "한복 입은 아기 판다 먹보의 사극 말투 미니 세트. 붓글씨 세로 문구와 낙관 도장으로 멋을 냈어요.",
+  "style": "수묵 담채 · 붓글씨 세로쓰기 · 카카오/LINE 미니 세트",
+  "anim": [
+   {
+    "file": "series/meokbo/anim/01.webp",
+    "name": "문안 인사 드리오"
+   },
+   {
+    "file": "series/meokbo/anim/02.webp",
+    "name": "고생 많았소"
+   },
+   {
+    "file": "series/meokbo/anim/03.webp",
+    "name": "알겠소"
+   },
+   {
+    "file": "series/meokbo/anim/04.webp",
+    "name": "진지 드셨소?"
+   },
+   {
+    "file": "series/meokbo/anim/05.webp",
+    "name": "아니 되오!"
+   },
+   {
+    "file": "series/meokbo/anim/06.webp",
+    "name": "통촉하소서"
+   },
+   {
+    "file": "series/meokbo/anim/07.webp",
+    "name": "퇴청하겠소"
+   },
+   {
+    "file": "series/meokbo/anim/08.webp",
+    "name": "경사로다!"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/meokbo/still/01.png",
+    "name": "문안 인사 드리오"
+   },
+   {
+    "file": "series/meokbo/still/02.png",
+    "name": "고생 많았소"
+   },
+   {
+    "file": "series/meokbo/still/03.png",
+    "name": "알겠소"
+   },
+   {
+    "file": "series/meokbo/still/04.png",
+    "name": "진지 드셨소?"
+   },
+   {
+    "file": "series/meokbo/still/05.png",
+    "name": "아니 되오!"
+   },
+   {
+    "file": "series/meokbo/still/06.png",
+    "name": "통촉하소서"
+   },
+   {
+    "file": "series/meokbo/still/07.png",
+    "name": "퇴청하겠소"
+   },
+   {
+    "file": "series/meokbo/still/08.png",
+    "name": "경사로다!"
+   }
+  ],
+  "messengers": "downloads/messengers/meokbo-messengers.zip"
+ },
+ {
+  "id": "tungkong",
+  "title": "텅콩이",
+  "desc": "머릿속이 텅~ 빈 낙서형 흰둥이 텅콩이. 긴 중안부, 방귀, 시큰둥까지 요즘 이모티콘 트렌드를 모았어요. 선이 사각사각 떨리는 낙서 애니메이션.",
+  "style": "낙서형 흰둥이 · 롱 중안부 · 펜 낙서 떨림",
+  "anim": [
+   {
+    "file": "series/tungkong/anim/01.webp",
+    "name": "텅..."
+   },
+   {
+    "file": "series/tungkong/anim/02.webp",
+    "name": "??"
+   },
+   {
+    "file": "series/tungkong/anim/03.webp",
+    "name": "꾸벅"
+   },
+   {
+    "file": "series/tungkong/anim/04.webp",
+    "name": "시큰둥"
+   },
+   {
+    "file": "series/tungkong/anim/05.webp",
+    "name": "감동"
+   },
+   {
+    "file": "series/tungkong/anim/06.webp",
+    "name": "뿡"
+   },
+   {
+    "file": "series/tungkong/anim/07.webp",
+    "name": "나 아님"
+   },
+   {
+    "file": "series/tungkong/anim/08.webp",
+    "name": "어쩔티비"
+   },
+   {
+    "file": "series/tungkong/anim/09.webp",
+    "name": "메롱"
+   },
+   {
+    "file": "series/tungkong/anim/10.webp",
+    "name": "몰?루"
+   },
+   {
+    "file": "series/tungkong/anim/11.webp",
+    "name": "ㅇㅇ"
+   },
+   {
+    "file": "series/tungkong/anim/12.webp",
+    "name": "띠용"
+   },
+   {
+    "file": "series/tungkong/anim/13.webp",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/tungkong/anim/14.webp",
+    "name": "응 아니야"
+   },
+   {
+    "file": "series/tungkong/anim/15.webp",
+    "name": "킹받네"
+   },
+   {
+    "file": "series/tungkong/anim/16.webp",
+    "name": "할 말 잃음"
+   },
+   {
+    "file": "series/tungkong/anim/17.webp",
+    "name": "오히려 좋아"
+   },
+   {
+    "file": "series/tungkong/anim/18.webp",
+    "name": "무지성 박수"
+   },
+   {
+    "file": "series/tungkong/anim/19.webp",
+    "name": "월요일 싫어"
+   },
+   {
+    "file": "series/tungkong/anim/20.webp",
+    "name": "퇴근 시켜줘"
+   },
+   {
+    "file": "series/tungkong/anim/21.webp",
+    "name": "그럴 수 있지"
+   },
+   {
+    "file": "series/tungkong/anim/22.webp",
+    "name": "아무 생각 없음"
+   },
+   {
+    "file": "series/tungkong/anim/23.webp",
+    "name": "ㄹㅇㅋㅋ"
+   },
+   {
+    "file": "series/tungkong/anim/24.webp",
+    "name": "바이"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/tungkong/still/01.png",
+    "name": "텅..."
+   },
+   {
+    "file": "series/tungkong/still/02.png",
+    "name": "??"
+   },
+   {
+    "file": "series/tungkong/still/03.png",
+    "name": "꾸벅"
+   },
+   {
+    "file": "series/tungkong/still/04.png",
+    "name": "시큰둥"
+   },
+   {
+    "file": "series/tungkong/still/05.png",
+    "name": "감동"
+   },
+   {
+    "file": "series/tungkong/still/06.png",
+    "name": "뿡"
+   },
+   {
+    "file": "series/tungkong/still/07.png",
+    "name": "나 아님"
+   },
+   {
+    "file": "series/tungkong/still/08.png",
+    "name": "어쩔티비"
+   },
+   {
+    "file": "series/tungkong/still/09.png",
+    "name": "메롱"
+   },
+   {
+    "file": "series/tungkong/still/10.png",
+    "name": "몰?루"
+   },
+   {
+    "file": "series/tungkong/still/11.png",
+    "name": "ㅇㅇ"
+   },
+   {
+    "file": "series/tungkong/still/12.png",
+    "name": "띠용"
+   },
+   {
+    "file": "series/tungkong/still/13.png",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/tungkong/still/14.png",
+    "name": "응 아니야"
+   },
+   {
+    "file": "series/tungkong/still/15.png",
+    "name": "킹받네"
+   },
+   {
+    "file": "series/tungkong/still/16.png",
+    "name": "할 말 잃음"
+   },
+   {
+    "file": "series/tungkong/still/17.png",
+    "name": "오히려 좋아"
+   },
+   {
+    "file": "series/tungkong/still/18.png",
+    "name": "무지성 박수"
+   },
+   {
+    "file": "series/tungkong/still/19.png",
+    "name": "월요일 싫어"
+   },
+   {
+    "file": "series/tungkong/still/20.png",
+    "name": "퇴근 시켜줘"
+   },
+   {
+    "file": "series/tungkong/still/21.png",
+    "name": "그럴 수 있지"
+   },
+   {
+    "file": "series/tungkong/still/22.png",
+    "name": "아무 생각 없음"
+   },
+   {
+    "file": "series/tungkong/still/23.png",
+    "name": "ㄹㅇㅋㅋ"
+   },
+   {
+    "file": "series/tungkong/still/24.png",
+    "name": "바이"
+   }
+  ],
+  "messengers": "downloads/messengers/tungkong-messengers.zip"
+ },
+ {
+  "id": "chapssal",
+  "title": "찹쌀이 큰글씨 존댓말",
+  "desc": "부모님, 어른, 직장 단톡방에서 바로 쓰는 큰 글씨 존댓말 세트. 글씨만 봐도 한 번에 읽히게 크게 키웠어요.",
+  "style": "큰 글씨 · 존댓말 · 실용 답장 (LINE 큰글씨 트렌드)",
+  "anim": [
+   {
+    "file": "series/chapssal/anim/01.webp",
+    "name": "안녕하세요"
+   },
+   {
+    "file": "series/chapssal/anim/02.webp",
+    "name": "좋아요!"
+   },
+   {
+    "file": "series/chapssal/anim/03.webp",
+    "name": "감동이에요"
+   },
+   {
+    "file": "series/chapssal/anim/04.webp",
+    "name": "어머나!"
+   },
+   {
+    "file": "series/chapssal/anim/05.webp",
+    "name": "확인했어요"
+   },
+   {
+    "file": "series/chapssal/anim/06.webp",
+    "name": "잠시만요"
+   },
+   {
+    "file": "series/chapssal/anim/07.webp",
+    "name": "사랑해요"
+   },
+   {
+    "file": "series/chapssal/anim/08.webp",
+    "name": "잘 자요"
+   },
+   {
+    "file": "series/chapssal/anim/09.webp",
+    "name": "안 돼요!"
+   },
+   {
+    "file": "series/chapssal/anim/10.webp",
+    "name": "정신없어요"
+   },
+   {
+    "file": "series/chapssal/anim/11.webp",
+    "name": "좋은 아침이에요"
+   },
+   {
+    "file": "series/chapssal/anim/12.webp",
+    "name": "고마워요~"
+   },
+   {
+    "file": "series/chapssal/anim/13.webp",
+    "name": "축하드려요"
+   },
+   {
+    "file": "series/chapssal/anim/14.webp",
+    "name": "힘내세요!"
+   },
+   {
+    "file": "series/chapssal/anim/15.webp",
+    "name": "미안해요"
+   },
+   {
+    "file": "series/chapssal/anim/16.webp",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/chapssal/anim/17.webp",
+    "name": "깜짝이야"
+   },
+   {
+    "file": "series/chapssal/anim/18.webp",
+    "name": "보고 싶어요"
+   },
+   {
+    "file": "series/chapssal/anim/19.webp",
+    "name": "최고예요"
+   },
+   {
+    "file": "series/chapssal/anim/20.webp",
+    "name": "건강하세요"
+   },
+   {
+    "file": "series/chapssal/anim/21.webp",
+    "name": "식사하셨어요?"
+   },
+   {
+    "file": "series/chapssal/anim/22.webp",
+    "name": "좋은 꿈 꾸세요"
+   },
+   {
+    "file": "series/chapssal/anim/23.webp",
+    "name": "네, 알겠습니다"
+   },
+   {
+    "file": "series/chapssal/anim/24.webp",
+    "name": "조심히 가세요"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/chapssal/still/01.png",
+    "name": "안녕하세요"
+   },
+   {
+    "file": "series/chapssal/still/02.png",
+    "name": "좋아요!"
+   },
+   {
+    "file": "series/chapssal/still/03.png",
+    "name": "감동이에요"
+   },
+   {
+    "file": "series/chapssal/still/04.png",
+    "name": "어머나!"
+   },
+   {
+    "file": "series/chapssal/still/05.png",
+    "name": "확인했어요"
+   },
+   {
+    "file": "series/chapssal/still/06.png",
+    "name": "잠시만요"
+   },
+   {
+    "file": "series/chapssal/still/07.png",
+    "name": "사랑해요"
+   },
+   {
+    "file": "series/chapssal/still/08.png",
+    "name": "잘 자요"
+   },
+   {
+    "file": "series/chapssal/still/09.png",
+    "name": "안 돼요!"
+   },
+   {
+    "file": "series/chapssal/still/10.png",
+    "name": "정신없어요"
+   },
+   {
+    "file": "series/chapssal/still/11.png",
+    "name": "좋은 아침이에요"
+   },
+   {
+    "file": "series/chapssal/still/12.png",
+    "name": "고마워요~"
+   },
+   {
+    "file": "series/chapssal/still/13.png",
+    "name": "축하드려요"
+   },
+   {
+    "file": "series/chapssal/still/14.png",
+    "name": "힘내세요!"
+   },
+   {
+    "file": "series/chapssal/still/15.png",
+    "name": "미안해요"
+   },
+   {
+    "file": "series/chapssal/still/16.png",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/chapssal/still/17.png",
+    "name": "깜짝이야"
+   },
+   {
+    "file": "series/chapssal/still/18.png",
+    "name": "보고 싶어요"
+   },
+   {
+    "file": "series/chapssal/still/19.png",
+    "name": "최고예요"
+   },
+   {
+    "file": "series/chapssal/still/20.png",
+    "name": "건강하세요"
+   },
+   {
+    "file": "series/chapssal/still/21.png",
+    "name": "식사하셨어요?"
+   },
+   {
+    "file": "series/chapssal/still/22.png",
+    "name": "좋은 꿈 꾸세요"
+   },
+   {
+    "file": "series/chapssal/still/23.png",
+    "name": "네, 알겠습니다"
+   },
+   {
+    "file": "series/chapssal/still/24.png",
+    "name": "조심히 가세요"
+   }
+  ],
+  "messengers": "downloads/messengers/chapssal-messengers.zip"
+ },
+ {
+  "id": "kongal",
+  "title": "콩알 미니 리액션",
+  "desc": "말풍선 옆에 톡 붙이는 작은 리액션용 콩알들. 카카오 미니 이모티콘, LINE 이모지, 텔레그램 커스텀 이모지, 디스코드 이모지 크기로도 받을 수 있어요.",
+  "style": "미니 이모지 · 리액션 · 180/128/100px 동봉",
+  "anim": [
+   {
+    "file": "series/kongal/anim/01.webp",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/kongal/anim/02.webp",
+    "name": "굿"
+   },
+   {
+    "file": "series/kongal/anim/03.webp",
+    "name": "ㅋㅋ"
+   },
+   {
+    "file": "series/kongal/anim/04.webp",
+    "name": "헐"
+   },
+   {
+    "file": "series/kongal/anim/05.webp",
+    "name": "넵"
+   },
+   {
+    "file": "series/kongal/anim/06.webp",
+    "name": "??"
+   },
+   {
+    "file": "series/kongal/anim/07.webp",
+    "name": "!!"
+   },
+   {
+    "file": "series/kongal/anim/08.webp",
+    "name": "ㅠㅠ"
+   },
+   {
+    "file": "series/kongal/anim/09.webp",
+    "name": "축하"
+   },
+   {
+    "file": "series/kongal/anim/10.webp",
+    "name": "감사"
+   },
+   {
+    "file": "series/kongal/anim/11.webp",
+    "name": "꾸벅"
+   },
+   {
+    "file": "series/kongal/anim/12.webp",
+    "name": "감동"
+   },
+   {
+    "file": "series/kongal/anim/13.webp",
+    "name": "사랑"
+   },
+   {
+    "file": "series/kongal/anim/14.webp",
+    "name": "화남"
+   },
+   {
+    "file": "series/kongal/anim/15.webp",
+    "name": "졸림"
+   },
+   {
+    "file": "series/kongal/anim/16.webp",
+    "name": "배꼽"
+   },
+   {
+    "file": "series/kongal/anim/17.webp",
+    "name": "확인"
+   },
+   {
+    "file": "series/kongal/anim/18.webp",
+    "name": "대박"
+   },
+   {
+    "file": "series/kongal/anim/19.webp",
+    "name": "최고"
+   },
+   {
+    "file": "series/kongal/anim/20.webp",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/kongal/anim/21.webp",
+    "name": "뿡"
+   },
+   {
+    "file": "series/kongal/anim/22.webp",
+    "name": "텅"
+   },
+   {
+    "file": "series/kongal/anim/23.webp",
+    "name": "굿밤"
+   },
+   {
+    "file": "series/kongal/anim/24.webp",
+    "name": "하이"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kongal/still/01.png",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/kongal/still/02.png",
+    "name": "굿"
+   },
+   {
+    "file": "series/kongal/still/03.png",
+    "name": "ㅋㅋ"
+   },
+   {
+    "file": "series/kongal/still/04.png",
+    "name": "헐"
+   },
+   {
+    "file": "series/kongal/still/05.png",
+    "name": "넵"
+   },
+   {
+    "file": "series/kongal/still/06.png",
+    "name": "??"
+   },
+   {
+    "file": "series/kongal/still/07.png",
+    "name": "!!"
+   },
+   {
+    "file": "series/kongal/still/08.png",
+    "name": "ㅠㅠ"
+   },
+   {
+    "file": "series/kongal/still/09.png",
+    "name": "축하"
+   },
+   {
+    "file": "series/kongal/still/10.png",
+    "name": "감사"
+   },
+   {
+    "file": "series/kongal/still/11.png",
+    "name": "꾸벅"
+   },
+   {
+    "file": "series/kongal/still/12.png",
+    "name": "감동"
+   },
+   {
+    "file": "series/kongal/still/13.png",
+    "name": "사랑"
+   },
+   {
+    "file": "series/kongal/still/14.png",
+    "name": "화남"
+   },
+   {
+    "file": "series/kongal/still/15.png",
+    "name": "졸림"
+   },
+   {
+    "file": "series/kongal/still/16.png",
+    "name": "배꼽"
+   },
+   {
+    "file": "series/kongal/still/17.png",
+    "name": "확인"
+   },
+   {
+    "file": "series/kongal/still/18.png",
+    "name": "대박"
+   },
+   {
+    "file": "series/kongal/still/19.png",
+    "name": "최고"
+   },
+   {
+    "file": "series/kongal/still/20.png",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/kongal/still/21.png",
+    "name": "뿡"
+   },
+   {
+    "file": "series/kongal/still/22.png",
+    "name": "텅"
+   },
+   {
+    "file": "series/kongal/still/23.png",
+    "name": "굿밤"
+   },
+   {
+    "file": "series/kongal/still/24.png",
+    "name": "하이"
+   }
+  ],
+  "messengers": "downloads/messengers/kongal-messengers.zip"
+ },
+ {
   "id": "tosil",
   "title": "토실이",
   "desc": "볼 빵빵 햄스터 토실이의 쨍한 리액션 모음. 굵고 통통 튀는 글씨로 단톡방 분위기를 살려요.",
@@ -199,7 +1086,8 @@
     "file": "series/tosil/still/24.png",
     "name": "바이바이"
    }
-  ]
+  ],
+  "messengers": "downloads/messengers/tosil-messengers.zip"
  },
  {
   "id": "bposong",
@@ -401,7 +1289,8 @@
     "file": "series/bposong/still/24.png",
     "name": "또 봐"
    }
-  ]
+  ],
+  "messengers": "downloads/messengers/bposong-messengers.zip"
  },
  {
   "id": "dotnyang",
@@ -603,7 +1492,8 @@
     "file": "series/dotnyang/still/24.png",
     "name": "로그아웃"
    }
-  ]
+  ],
+  "messengers": "downloads/messengers/dotnyang-messengers.zip"
  },
  {
   "id": "poksin",
@@ -805,7 +1695,8 @@
     "file": "series/poksin/still/24.png",
     "name": "꿀잠"
    }
-  ]
+  ],
+  "messengers": "downloads/messengers/poksin-messengers.zip"
  },
  {
   "id": "kkeujeok",
