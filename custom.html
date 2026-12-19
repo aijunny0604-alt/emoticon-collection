@@ -82,20 +82,21 @@ function render(c,size){const x=c.getContext('2d');x.clearRect(0,0,size,size);co
  const fam=`"${st.font}"`;const big=st.font==='Dongle'||st.font==='Cute Font'?1.45:1;const fs=96*big;x.font=`${fs}px ${fam}`;
  const maxW=330,maxH=104;const measure=ls=>Math.max(...ls.map(l=>x.measureText(l).width));
  let w1=measure(lines);if(w1>fs*4.2&&t.includes(' ')){const sp=[...t].map((c,i)=>c===' '?i:-1).filter(i=>i>=0);const m=sp.reduce((a,b)=>Math.abs(b-t.length/2)<Math.abs(a-t.length/2)?b:a);lines=[t.slice(0,m),t.slice(m+1)];}
- const lh=fs*0.95;const W0=measure(lines)+28,H0=lh*lines.length+18;const sc=Math.min(maxW/W0,maxH/H0,1.6)*S;
+ const lh=fs*0.95;const W0=measure(lines)+30,H0=lh*lines.length+10;const sc=Math.min(maxW/W0,maxH/H0,1.6)*S;
  x.save();const cy=(top?62:300)*S;x.translate(180*S,cy);x.scale(sc,sc);x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.font=`${fs}px ${fam}`;
  const y0=-(lines.length-1)*lh/2;
- lines.forEach((l,i)=>{const y=y0+i*lh;if(th.o){x.strokeStyle=th.o;x.lineWidth=30;x.strokeText(l,0,y);}x.strokeStyle=th.i;x.lineWidth=th.o?16:14;x.strokeText(l,0,y);
+ lines.forEach((l,i)=>{const y=y0+i*lh;if(th.o){x.strokeStyle=th.o;x.lineWidth=14*S/sc;x.strokeText(l,0,y);}x.strokeStyle=th.i;x.lineWidth=7*S/sc;x.strokeText(l,0,y);
   if(th.f.length>1){const g=x.createLinearGradient(0,y-fs*0.45,0,y+fs*0.45);g.addColorStop(0,th.f[0]);g.addColorStop(1,th.f[1]);x.fillStyle=g;}else x.fillStyle=th.f[0];x.fillText(l,0,y);});
  x.restore();}
-function draw(){render(cv,360);}
+function ensure(){return document.fonts.load(`80px "${st.font}"`,phrase()+'0123456789').catch(()=>{});}
+function draw(){render(cv,360);ensure().then(()=>render(cv,360));}
 function outlined(src,size,px){const c=document.createElement('canvas');c.width=c.height=size;const x=c.getContext('2d');const pad=px+6;const inner=size-pad*2;
  const sil=document.createElement('canvas');sil.width=sil.height=inner;const s=sil.getContext('2d');s.drawImage(src,0,0,inner,inner);s.globalCompositeOperation='source-in';s.fillStyle='#fff';s.fillRect(0,0,inner,inner);
  for(let a=0;a<24;a++){const r=a/24*Math.PI*2;x.drawImage(sil,pad+Math.cos(r)*px,pad+Math.sin(r)*px);}x.drawImage(src,pad,pad,inner,inner);return c;}
 function save(c,type,name){c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);},type,0.9);}
-document.querySelectorAll('.dl button').forEach(b=>b.onclick=()=>{const base=(phrase().replace(/[\\/:*?"<>|]/g,'')||'sticker');const mk=sz=>{const c=document.createElement('canvas');c.width=c.height=sz;render(c,sz);return c;};
+document.querySelectorAll('.dl button').forEach(b=>b.onclick=()=>ensure().then(()=>{const base=(phrase().replace(/[\\/:*?"<>|]/g,'')||'sticker');const mk=sz=>{const c=document.createElement('canvas');c.width=c.height=sz;render(c,sz);return c;};
  switch(b.dataset.s){case'kakao':save(mk(360),'image/png',base+'_kakao_360.png');break;case'wa':save(outlined(mk(512),512,8),'image/webp',base+'_whatsapp_512.webp');break;
  case'tg':save(mk(512),'image/webp',base+'_telegram_512.webp');break;case'line':save(mk(320),'image/png',base+'_line_discord_320.png');break;
- case'emoji':save(mk(128),'image/png',base+'_emoji_128.png');break;case'mini':save(mk(180),'image/png',base+'_mini_180.png');break;}});
+ case'emoji':save(mk(128),'image/png',base+'_emoji_128.png');break;case'mini':save(mk(180),'image/png',base+'_mini_180.png');break;}}));
 loadFont().then(draw);document.fonts.ready.then(draw);
 </script></body></html>
