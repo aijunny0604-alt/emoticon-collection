@@ -1,5 +1,411 @@
 [
  {
+  "id": "dotchi",
+  "title": "도치",
+  "desc": "알 모양 휴대용 게임기 속에 사는 도트 펫 도치. 밥 주고, 똥 치우고, 486 · 1004 · 8282 삐삐 숫자까지. 액정이 깜빡깜빡 움직여요.",
+  "style": "90년대 다마고치 감성 · LCD 도트 · 삐삐 숫자",
+  "anim": [
+   {
+    "file": "series/dotchi/anim/01.webp",
+    "name": "안녕!"
+   },
+   {
+    "file": "series/dotchi/anim/02.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/dotchi/anim/03.webp",
+    "name": "밥 줘"
+   },
+   {
+    "file": "series/dotchi/anim/04.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/dotchi/anim/05.webp",
+    "name": "똥 쌌어"
+   },
+   {
+    "file": "series/dotchi/anim/06.webp",
+    "name": "치워줘!"
+   },
+   {
+    "file": "series/dotchi/anim/07.webp",
+    "name": "아파..."
+   },
+   {
+    "file": "series/dotchi/anim/08.webp",
+    "name": "주사 싫어"
+   },
+   {
+    "file": "series/dotchi/anim/09.webp",
+    "name": "놀아줘"
+   },
+   {
+    "file": "series/dotchi/anim/10.webp",
+    "name": "이겼다!"
+   },
+   {
+    "file": "series/dotchi/anim/11.webp",
+    "name": "졌다..."
+   },
+   {
+    "file": "series/dotchi/anim/12.webp",
+    "name": "불 꺼줘"
+   },
+   {
+    "file": "series/dotchi/anim/13.webp",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/dotchi/anim/14.webp",
+    "name": "일어나!"
+   },
+   {
+    "file": "series/dotchi/anim/15.webp",
+    "name": "사랑 게이지 MAX"
+   },
+   {
+    "file": "series/dotchi/anim/16.webp",
+    "name": "진화했다!"
+   },
+   {
+    "file": "series/dotchi/anim/17.webp",
+    "name": "레벨 업!"
+   },
+   {
+    "file": "series/dotchi/anim/18.webp",
+    "name": "486 사랑해"
+   },
+   {
+    "file": "series/dotchi/anim/19.webp",
+    "name": "1004 천사"
+   },
+   {
+    "file": "series/dotchi/anim/20.webp",
+    "name": "8282 빨리빨리"
+   },
+   {
+    "file": "series/dotchi/anim/21.webp",
+    "name": "18:00 퇴근!"
+   },
+   {
+    "file": "series/dotchi/anim/22.webp",
+    "name": "심심해"
+   },
+   {
+    "file": "series/dotchi/anim/23.webp",
+    "name": "칭찬해줘"
+   },
+   {
+    "file": "series/dotchi/anim/24.webp",
+    "name": "응애 태어났어"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/dotchi/still/01.png",
+    "name": "안녕!"
+   },
+   {
+    "file": "series/dotchi/still/02.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/dotchi/still/03.png",
+    "name": "밥 줘"
+   },
+   {
+    "file": "series/dotchi/still/04.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/dotchi/still/05.png",
+    "name": "똥 쌌어"
+   },
+   {
+    "file": "series/dotchi/still/06.png",
+    "name": "치워줘!"
+   },
+   {
+    "file": "series/dotchi/still/07.png",
+    "name": "아파..."
+   },
+   {
+    "file": "series/dotchi/still/08.png",
+    "name": "주사 싫어"
+   },
+   {
+    "file": "series/dotchi/still/09.png",
+    "name": "놀아줘"
+   },
+   {
+    "file": "series/dotchi/still/10.png",
+    "name": "이겼다!"
+   },
+   {
+    "file": "series/dotchi/still/11.png",
+    "name": "졌다..."
+   },
+   {
+    "file": "series/dotchi/still/12.png",
+    "name": "불 꺼줘"
+   },
+   {
+    "file": "series/dotchi/still/13.png",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/dotchi/still/14.png",
+    "name": "일어나!"
+   },
+   {
+    "file": "series/dotchi/still/15.png",
+    "name": "사랑 게이지 MAX"
+   },
+   {
+    "file": "series/dotchi/still/16.png",
+    "name": "진화했다!"
+   },
+   {
+    "file": "series/dotchi/still/17.png",
+    "name": "레벨 업!"
+   },
+   {
+    "file": "series/dotchi/still/18.png",
+    "name": "486 사랑해"
+   },
+   {
+    "file": "series/dotchi/still/19.png",
+    "name": "1004 천사"
+   },
+   {
+    "file": "series/dotchi/still/20.png",
+    "name": "8282 빨리빨리"
+   },
+   {
+    "file": "series/dotchi/still/21.png",
+    "name": "18:00 퇴근!"
+   },
+   {
+    "file": "series/dotchi/still/22.png",
+    "name": "심심해"
+   },
+   {
+    "file": "series/dotchi/still/23.png",
+    "name": "칭찬해줘"
+   },
+   {
+    "file": "series/dotchi/still/24.png",
+    "name": "응애 태어났어"
+   }
+  ],
+  "messengers": "downloads/messengers/dotchi-messengers.zip"
+ },
+ {
+  "id": "dotchi_mini",
+  "title": "도치 미니",
+  "desc": "액정 화면 조각 같은 도트 미니 이모티콘. 짧은 말 사이에 툭 끼워 쓰거나 이어 붙여 문장처럼 써요.",
+  "style": "미니 이모티콘 · LCD 도트 · 픽셀 글씨",
+  "anim": [
+   {
+    "file": "series/dotchi_mini/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/dotchi_mini/anim/02.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/dotchi_mini/anim/03.webp",
+    "name": "뿌직"
+   },
+   {
+    "file": "series/dotchi_mini/anim/04.webp",
+    "name": "아파"
+   },
+   {
+    "file": "series/dotchi_mini/anim/05.webp",
+    "name": "좋아"
+   },
+   {
+    "file": "series/dotchi_mini/anim/06.webp",
+    "name": "MAX"
+   },
+   {
+    "file": "series/dotchi_mini/anim/07.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/dotchi_mini/anim/08.webp",
+    "name": "놀자"
+   },
+   {
+    "file": "series/dotchi_mini/anim/09.webp",
+    "name": "486"
+   },
+   {
+    "file": "series/dotchi_mini/anim/10.webp",
+    "name": "1004"
+   },
+   {
+    "file": "series/dotchi_mini/anim/11.webp",
+    "name": "8282"
+   },
+   {
+    "file": "series/dotchi_mini/anim/12.webp",
+    "name": "WIN"
+   },
+   {
+    "file": "series/dotchi_mini/anim/13.webp",
+    "name": "LOSE"
+   },
+   {
+    "file": "series/dotchi_mini/anim/14.webp",
+    "name": "헉"
+   },
+   {
+    "file": "series/dotchi_mini/anim/15.webp",
+    "name": "엥?"
+   },
+   {
+    "file": "series/dotchi_mini/anim/16.webp",
+    "name": "흥"
+   },
+   {
+    "file": "series/dotchi_mini/anim/17.webp",
+    "name": "ㅠㅠ"
+   },
+   {
+    "file": "series/dotchi_mini/anim/18.webp",
+    "name": "OK"
+   },
+   {
+    "file": "series/dotchi_mini/anim/19.webp",
+    "name": "NO"
+   },
+   {
+    "file": "series/dotchi_mini/anim/20.webp",
+    "name": "방전"
+   },
+   {
+    "file": "series/dotchi_mini/anim/21.webp",
+    "name": "응애"
+   },
+   {
+    "file": "series/dotchi_mini/anim/22.webp",
+    "name": "최고"
+   },
+   {
+    "file": "series/dotchi_mini/anim/23.webp",
+    "name": "신나"
+   },
+   {
+    "file": "series/dotchi_mini/anim/24.webp",
+    "name": "LV UP"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/dotchi_mini/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/dotchi_mini/still/02.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/dotchi_mini/still/03.png",
+    "name": "뿌직"
+   },
+   {
+    "file": "series/dotchi_mini/still/04.png",
+    "name": "아파"
+   },
+   {
+    "file": "series/dotchi_mini/still/05.png",
+    "name": "좋아"
+   },
+   {
+    "file": "series/dotchi_mini/still/06.png",
+    "name": "MAX"
+   },
+   {
+    "file": "series/dotchi_mini/still/07.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/dotchi_mini/still/08.png",
+    "name": "놀자"
+   },
+   {
+    "file": "series/dotchi_mini/still/09.png",
+    "name": "486"
+   },
+   {
+    "file": "series/dotchi_mini/still/10.png",
+    "name": "1004"
+   },
+   {
+    "file": "series/dotchi_mini/still/11.png",
+    "name": "8282"
+   },
+   {
+    "file": "series/dotchi_mini/still/12.png",
+    "name": "WIN"
+   },
+   {
+    "file": "series/dotchi_mini/still/13.png",
+    "name": "LOSE"
+   },
+   {
+    "file": "series/dotchi_mini/still/14.png",
+    "name": "헉"
+   },
+   {
+    "file": "series/dotchi_mini/still/15.png",
+    "name": "엥?"
+   },
+   {
+    "file": "series/dotchi_mini/still/16.png",
+    "name": "흥"
+   },
+   {
+    "file": "series/dotchi_mini/still/17.png",
+    "name": "ㅠㅠ"
+   },
+   {
+    "file": "series/dotchi_mini/still/18.png",
+    "name": "OK"
+   },
+   {
+    "file": "series/dotchi_mini/still/19.png",
+    "name": "NO"
+   },
+   {
+    "file": "series/dotchi_mini/still/20.png",
+    "name": "방전"
+   },
+   {
+    "file": "series/dotchi_mini/still/21.png",
+    "name": "응애"
+   },
+   {
+    "file": "series/dotchi_mini/still/22.png",
+    "name": "최고"
+   },
+   {
+    "file": "series/dotchi_mini/still/23.png",
+    "name": "신나"
+   },
+   {
+    "file": "series/dotchi_mini/still/24.png",
+    "name": "LV UP"
+   }
+  ],
+  "messengers": "downloads/messengers/dotchi_mini-messengers.zip"
+ },
+ {
   "id": "hamjji",
   "title": "햄찌",
   "desc": "대충 그린 듯 허술해서 더 귀여운 햄스터 햄찌. 볼 빵빵, 초근접 확대, 쳇바퀴 인생까지. 선이 사각사각 떨려요.",
