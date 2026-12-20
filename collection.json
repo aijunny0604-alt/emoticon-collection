@@ -1,5 +1,817 @@
 [
  {
+  "id": "hamjji",
+  "title": "햄찌",
+  "desc": "대충 그린 듯 허술해서 더 귀여운 햄스터 햄찌. 볼 빵빵, 초근접 확대, 쳇바퀴 인생까지. 선이 사각사각 떨려요.",
+  "style": "허술 귀여움 · 대충 그린 햄스터 · 확대 짤",
+  "anim": [
+   {
+    "file": "series/hamjji/anim/01.webp",
+    "name": "ㅎㅇ"
+   },
+   {
+    "file": "series/hamjji/anim/02.webp",
+    "name": "뭐함?"
+   },
+   {
+    "file": "series/hamjji/anim/03.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/hamjji/anim/04.webp",
+    "name": "해바라기씨 내놔"
+   },
+   {
+    "file": "series/hamjji/anim/05.webp",
+    "name": "볼 빵빵"
+   },
+   {
+    "file": "series/hamjji/anim/06.webp",
+    "name": "킹받네"
+   },
+   {
+    "file": "series/hamjji/anim/07.webp",
+    "name": "우와"
+   },
+   {
+    "file": "series/hamjji/anim/08.webp",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/hamjji/anim/09.webp",
+    "name": "쳇바퀴 인생"
+   },
+   {
+    "file": "series/hamjji/anim/10.webp",
+    "name": "그래서?"
+   },
+   {
+    "file": "series/hamjji/anim/11.webp",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/hamjji/anim/12.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/hamjji/anim/13.webp",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/hamjji/anim/14.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/hamjji/anim/15.webp",
+    "name": "엥?"
+   },
+   {
+    "file": "series/hamjji/anim/16.webp",
+    "name": "귀찮아"
+   },
+   {
+    "file": "series/hamjji/anim/17.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/hamjji/anim/18.webp",
+    "name": "출근함"
+   },
+   {
+    "file": "series/hamjji/anim/19.webp",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/hamjji/anim/20.webp",
+    "name": "쳐다봄"
+   },
+   {
+    "file": "series/hamjji/anim/21.webp",
+    "name": "숨기"
+   },
+   {
+    "file": "series/hamjji/anim/22.webp",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/hamjji/anim/23.webp",
+    "name": "헉"
+   },
+   {
+    "file": "series/hamjji/anim/24.webp",
+    "name": "빠이"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/hamjji/still/01.png",
+    "name": "ㅎㅇ"
+   },
+   {
+    "file": "series/hamjji/still/02.png",
+    "name": "뭐함?"
+   },
+   {
+    "file": "series/hamjji/still/03.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/hamjji/still/04.png",
+    "name": "해바라기씨 내놔"
+   },
+   {
+    "file": "series/hamjji/still/05.png",
+    "name": "볼 빵빵"
+   },
+   {
+    "file": "series/hamjji/still/06.png",
+    "name": "킹받네"
+   },
+   {
+    "file": "series/hamjji/still/07.png",
+    "name": "우와"
+   },
+   {
+    "file": "series/hamjji/still/08.png",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/hamjji/still/09.png",
+    "name": "쳇바퀴 인생"
+   },
+   {
+    "file": "series/hamjji/still/10.png",
+    "name": "그래서?"
+   },
+   {
+    "file": "series/hamjji/still/11.png",
+    "name": "머쓱"
+   },
+   {
+    "file": "series/hamjji/still/12.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/hamjji/still/13.png",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/hamjji/still/14.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/hamjji/still/15.png",
+    "name": "엥?"
+   },
+   {
+    "file": "series/hamjji/still/16.png",
+    "name": "귀찮아"
+   },
+   {
+    "file": "series/hamjji/still/17.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/hamjji/still/18.png",
+    "name": "출근함"
+   },
+   {
+    "file": "series/hamjji/still/19.png",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/hamjji/still/20.png",
+    "name": "쳐다봄"
+   },
+   {
+    "file": "series/hamjji/still/21.png",
+    "name": "숨기"
+   },
+   {
+    "file": "series/hamjji/still/22.png",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/hamjji/still/23.png",
+    "name": "헉"
+   },
+   {
+    "file": "series/hamjji/still/24.png",
+    "name": "빠이"
+   }
+  ],
+  "messengers": "downloads/messengers/hamjji-messengers.zip"
+ },
+ {
+  "id": "ggnyang_m",
+  "title": "꽁냥커플 (남친 ver)",
+  "desc": "하늘색 곰 남친의 연애 답장 모음. 여친 ver와 함께 쓰면 '쪽', '꼭 안아줄게' 같은 장면이 짝을 이뤄요.",
+  "style": "커플 이모티콘 · 남친 ver · 몽글 낙서",
+  "anim": [
+   {
+    "file": "series/ggnyang_m/anim/01.webp",
+    "name": "자기야"
+   },
+   {
+    "file": "series/ggnyang_m/anim/02.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/ggnyang_m/anim/03.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ggnyang_m/anim/04.webp",
+    "name": "밥 먹었어?"
+   },
+   {
+    "file": "series/ggnyang_m/anim/05.webp",
+    "name": "데리러 갈게"
+   },
+   {
+    "file": "series/ggnyang_m/anim/06.webp",
+    "name": "잘 자 내 꿈 꿔"
+   },
+   {
+    "file": "series/ggnyang_m/anim/07.webp",
+    "name": "내가 잘못했어"
+   },
+   {
+    "file": "series/ggnyang_m/anim/08.webp",
+    "name": "오늘 예쁘다"
+   },
+   {
+    "file": "series/ggnyang_m/anim/09.webp",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/ggnyang_m/anim/10.webp",
+    "name": "안아줘"
+   },
+   {
+    "file": "series/ggnyang_m/anim/11.webp",
+    "name": "쪽"
+   },
+   {
+    "file": "series/ggnyang_m/anim/12.webp",
+    "name": "꼭 안아줄게"
+   },
+   {
+    "file": "series/ggnyang_m/anim/13.webp",
+    "name": "화 풀어~"
+   },
+   {
+    "file": "series/ggnyang_m/anim/14.webp",
+    "name": "맛있는 거 사줄게"
+   },
+   {
+    "file": "series/ggnyang_m/anim/15.webp",
+    "name": "내 거야"
+   },
+   {
+    "file": "series/ggnyang_m/anim/16.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ggnyang_m/anim/17.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/ggnyang_m/anim/18.webp",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ggnyang_m/anim/19.webp",
+    "name": "질투나"
+   },
+   {
+    "file": "series/ggnyang_m/anim/20.webp",
+    "name": "헤헤"
+   },
+   {
+    "file": "series/ggnyang_m/anim/21.webp",
+    "name": "고마워 자기"
+   },
+   {
+    "file": "series/ggnyang_m/anim/22.webp",
+    "name": "집 잘 들어갔어?"
+   },
+   {
+    "file": "series/ggnyang_m/anim/23.webp",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/ggnyang_m/anim/24.webp",
+    "name": "영원히 함께해"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/ggnyang_m/still/01.png",
+    "name": "자기야"
+   },
+   {
+    "file": "series/ggnyang_m/still/02.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/ggnyang_m/still/03.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ggnyang_m/still/04.png",
+    "name": "밥 먹었어?"
+   },
+   {
+    "file": "series/ggnyang_m/still/05.png",
+    "name": "데리러 갈게"
+   },
+   {
+    "file": "series/ggnyang_m/still/06.png",
+    "name": "잘 자 내 꿈 꿔"
+   },
+   {
+    "file": "series/ggnyang_m/still/07.png",
+    "name": "내가 잘못했어"
+   },
+   {
+    "file": "series/ggnyang_m/still/08.png",
+    "name": "오늘 예쁘다"
+   },
+   {
+    "file": "series/ggnyang_m/still/09.png",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/ggnyang_m/still/10.png",
+    "name": "안아줘"
+   },
+   {
+    "file": "series/ggnyang_m/still/11.png",
+    "name": "쪽"
+   },
+   {
+    "file": "series/ggnyang_m/still/12.png",
+    "name": "꼭 안아줄게"
+   },
+   {
+    "file": "series/ggnyang_m/still/13.png",
+    "name": "화 풀어~"
+   },
+   {
+    "file": "series/ggnyang_m/still/14.png",
+    "name": "맛있는 거 사줄게"
+   },
+   {
+    "file": "series/ggnyang_m/still/15.png",
+    "name": "내 거야"
+   },
+   {
+    "file": "series/ggnyang_m/still/16.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ggnyang_m/still/17.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/ggnyang_m/still/18.png",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ggnyang_m/still/19.png",
+    "name": "질투나"
+   },
+   {
+    "file": "series/ggnyang_m/still/20.png",
+    "name": "헤헤"
+   },
+   {
+    "file": "series/ggnyang_m/still/21.png",
+    "name": "고마워 자기"
+   },
+   {
+    "file": "series/ggnyang_m/still/22.png",
+    "name": "집 잘 들어갔어?"
+   },
+   {
+    "file": "series/ggnyang_m/still/23.png",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/ggnyang_m/still/24.png",
+    "name": "영원히 함께해"
+   }
+  ],
+  "messengers": "downloads/messengers/ggnyang_m-messengers.zip"
+ },
+ {
+  "id": "ggnyang_f",
+  "title": "꽁냥커플 (여친 ver)",
+  "desc": "리본 단 분홍 토끼 여친의 연애 답장 모음. 남친 ver와 짝을 맞춰 보내면 더 귀여워요.",
+  "style": "커플 이모티콘 · 여친 ver · 몽글 낙서",
+  "anim": [
+   {
+    "file": "series/ggnyang_f/anim/01.webp",
+    "name": "자기야~"
+   },
+   {
+    "file": "series/ggnyang_f/anim/02.webp",
+    "name": "보고 싶어ㅠㅠ"
+   },
+   {
+    "file": "series/ggnyang_f/anim/03.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ggnyang_f/anim/04.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/ggnyang_f/anim/05.webp",
+    "name": "데리러 와"
+   },
+   {
+    "file": "series/ggnyang_f/anim/06.webp",
+    "name": "잘 자 자기"
+   },
+   {
+    "file": "series/ggnyang_f/anim/07.webp",
+    "name": "흥!"
+   },
+   {
+    "file": "series/ggnyang_f/anim/08.webp",
+    "name": "나 예뻐?"
+   },
+   {
+    "file": "series/ggnyang_f/anim/09.webp",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/ggnyang_f/anim/10.webp",
+    "name": "안아줘"
+   },
+   {
+    "file": "series/ggnyang_f/anim/11.webp",
+    "name": "쪽"
+   },
+   {
+    "file": "series/ggnyang_f/anim/12.webp",
+    "name": "꼭 안아줘"
+   },
+   {
+    "file": "series/ggnyang_f/anim/13.webp",
+    "name": "삐졌어"
+   },
+   {
+    "file": "series/ggnyang_f/anim/14.webp",
+    "name": "맛있는 거 사줘"
+   },
+   {
+    "file": "series/ggnyang_f/anim/15.webp",
+    "name": "내 거야"
+   },
+   {
+    "file": "series/ggnyang_f/anim/16.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ggnyang_f/anim/17.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/ggnyang_f/anim/18.webp",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ggnyang_f/anim/19.webp",
+    "name": "질투나"
+   },
+   {
+    "file": "series/ggnyang_f/anim/20.webp",
+    "name": "히히"
+   },
+   {
+    "file": "series/ggnyang_f/anim/21.webp",
+    "name": "고마워 자기"
+   },
+   {
+    "file": "series/ggnyang_f/anim/22.webp",
+    "name": "집 도착!"
+   },
+   {
+    "file": "series/ggnyang_f/anim/23.webp",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/ggnyang_f/anim/24.webp",
+    "name": "영원히 함께해"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/ggnyang_f/still/01.png",
+    "name": "자기야~"
+   },
+   {
+    "file": "series/ggnyang_f/still/02.png",
+    "name": "보고 싶어ㅠㅠ"
+   },
+   {
+    "file": "series/ggnyang_f/still/03.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ggnyang_f/still/04.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/ggnyang_f/still/05.png",
+    "name": "데리러 와"
+   },
+   {
+    "file": "series/ggnyang_f/still/06.png",
+    "name": "잘 자 자기"
+   },
+   {
+    "file": "series/ggnyang_f/still/07.png",
+    "name": "흥!"
+   },
+   {
+    "file": "series/ggnyang_f/still/08.png",
+    "name": "나 예뻐?"
+   },
+   {
+    "file": "series/ggnyang_f/still/09.png",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/ggnyang_f/still/10.png",
+    "name": "안아줘"
+   },
+   {
+    "file": "series/ggnyang_f/still/11.png",
+    "name": "쪽"
+   },
+   {
+    "file": "series/ggnyang_f/still/12.png",
+    "name": "꼭 안아줘"
+   },
+   {
+    "file": "series/ggnyang_f/still/13.png",
+    "name": "삐졌어"
+   },
+   {
+    "file": "series/ggnyang_f/still/14.png",
+    "name": "맛있는 거 사줘"
+   },
+   {
+    "file": "series/ggnyang_f/still/15.png",
+    "name": "내 거야"
+   },
+   {
+    "file": "series/ggnyang_f/still/16.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ggnyang_f/still/17.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/ggnyang_f/still/18.png",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ggnyang_f/still/19.png",
+    "name": "질투나"
+   },
+   {
+    "file": "series/ggnyang_f/still/20.png",
+    "name": "히히"
+   },
+   {
+    "file": "series/ggnyang_f/still/21.png",
+    "name": "고마워 자기"
+   },
+   {
+    "file": "series/ggnyang_f/still/22.png",
+    "name": "집 도착!"
+   },
+   {
+    "file": "series/ggnyang_f/still/23.png",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/ggnyang_f/still/24.png",
+    "name": "영원히 함께해"
+   }
+  ],
+  "messengers": "downloads/messengers/ggnyang_f-messengers.zip"
+ },
+ {
+  "id": "kkotinsa",
+  "title": "꽃 인사",
+  "desc": "부모님·친척 단톡방에 딱 맞는 큰 글씨 꽃 인사. 장미, 카네이션, 해바라기, 수국이 반짝반짝 빛나요.",
+  "style": "큰 글씨 · 꽃 일러스트 · 반짝이 인사",
+  "anim": [
+   {
+    "file": "series/kkotinsa/anim/01.webp",
+    "name": "좋은 아침입니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/02.webp",
+    "name": "오늘도 행복하세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/03.webp",
+    "name": "건강하세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/04.webp",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/05.webp",
+    "name": "사랑합니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/06.webp",
+    "name": "수고 많으셨어요"
+   },
+   {
+    "file": "series/kkotinsa/anim/07.webp",
+    "name": "맛있는 점심 드세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/08.webp",
+    "name": "즐거운 주말 되세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/09.webp",
+    "name": "편안한 밤 되세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/10.webp",
+    "name": "축하드립니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/11.webp",
+    "name": "힘내세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/12.webp",
+    "name": "고맙습니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/13.webp",
+    "name": "반갑습니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/14.webp",
+    "name": "생일 축하드려요"
+   },
+   {
+    "file": "series/kkotinsa/anim/15.webp",
+    "name": "새해 복 많이 받으세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/16.webp",
+    "name": "메리 크리스마스"
+   },
+   {
+    "file": "series/kkotinsa/anim/17.webp",
+    "name": "늘 응원합니다"
+   },
+   {
+    "file": "series/kkotinsa/anim/18.webp",
+    "name": "보고 싶어요"
+   },
+   {
+    "file": "series/kkotinsa/anim/19.webp",
+    "name": "감기 조심하세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/20.webp",
+    "name": "좋은 하루 되세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/21.webp",
+    "name": "행복한 저녁 되세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/22.webp",
+    "name": "비 오는 날 조심하세요"
+   },
+   {
+    "file": "series/kkotinsa/anim/23.webp",
+    "name": "오늘도 화이팅"
+   },
+   {
+    "file": "series/kkotinsa/anim/24.webp",
+    "name": "복 많이 받으세요"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kkotinsa/still/01.png",
+    "name": "좋은 아침입니다"
+   },
+   {
+    "file": "series/kkotinsa/still/02.png",
+    "name": "오늘도 행복하세요"
+   },
+   {
+    "file": "series/kkotinsa/still/03.png",
+    "name": "건강하세요"
+   },
+   {
+    "file": "series/kkotinsa/still/04.png",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/kkotinsa/still/05.png",
+    "name": "사랑합니다"
+   },
+   {
+    "file": "series/kkotinsa/still/06.png",
+    "name": "수고 많으셨어요"
+   },
+   {
+    "file": "series/kkotinsa/still/07.png",
+    "name": "맛있는 점심 드세요"
+   },
+   {
+    "file": "series/kkotinsa/still/08.png",
+    "name": "즐거운 주말 되세요"
+   },
+   {
+    "file": "series/kkotinsa/still/09.png",
+    "name": "편안한 밤 되세요"
+   },
+   {
+    "file": "series/kkotinsa/still/10.png",
+    "name": "축하드립니다"
+   },
+   {
+    "file": "series/kkotinsa/still/11.png",
+    "name": "힘내세요"
+   },
+   {
+    "file": "series/kkotinsa/still/12.png",
+    "name": "고맙습니다"
+   },
+   {
+    "file": "series/kkotinsa/still/13.png",
+    "name": "반갑습니다"
+   },
+   {
+    "file": "series/kkotinsa/still/14.png",
+    "name": "생일 축하드려요"
+   },
+   {
+    "file": "series/kkotinsa/still/15.png",
+    "name": "새해 복 많이 받으세요"
+   },
+   {
+    "file": "series/kkotinsa/still/16.png",
+    "name": "메리 크리스마스"
+   },
+   {
+    "file": "series/kkotinsa/still/17.png",
+    "name": "늘 응원합니다"
+   },
+   {
+    "file": "series/kkotinsa/still/18.png",
+    "name": "보고 싶어요"
+   },
+   {
+    "file": "series/kkotinsa/still/19.png",
+    "name": "감기 조심하세요"
+   },
+   {
+    "file": "series/kkotinsa/still/20.png",
+    "name": "좋은 하루 되세요"
+   },
+   {
+    "file": "series/kkotinsa/still/21.png",
+    "name": "행복한 저녁 되세요"
+   },
+   {
+    "file": "series/kkotinsa/still/22.png",
+    "name": "비 오는 날 조심하세요"
+   },
+   {
+    "file": "series/kkotinsa/still/23.png",
+    "name": "오늘도 화이팅"
+   },
+   {
+    "file": "series/kkotinsa/still/24.png",
+    "name": "복 많이 받으세요"
+   }
+  ],
+  "messengers": "downloads/messengers/kkotinsa-messengers.zip"
+ },
+ {
   "id": "pengpeng",
   "title": "펭펭",
   "desc": "넥타이 맨 회사원 펭귄 펭펭의 직장 생활 답장 모음. 색종이를 오려 붙인 듯한 콜라주 그림이 스톱모션처럼 꼼지락거려요.",
