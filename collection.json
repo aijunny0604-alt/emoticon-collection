@@ -1,5 +1,614 @@
 [
  {
+  "id": "pengpeng",
+  "title": "펭펭",
+  "desc": "넥타이 맨 회사원 펭귄 펭펭의 직장 생활 답장 모음. 색종이를 오려 붙인 듯한 콜라주 그림이 스톱모션처럼 꼼지락거려요.",
+  "style": "색종이 콜라주 · 스톱모션 · 직장인 넵티콘",
+  "anim": [
+   {
+    "file": "series/pengpeng/anim/01.webp",
+    "name": "출근 싫어"
+   },
+   {
+    "file": "series/pengpeng/anim/02.webp",
+    "name": "넵!"
+   },
+   {
+    "file": "series/pengpeng/anim/03.webp",
+    "name": "넵넵넵"
+   },
+   {
+    "file": "series/pengpeng/anim/04.webp",
+    "name": "확인했습니다"
+   },
+   {
+    "file": "series/pengpeng/anim/05.webp",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/pengpeng/anim/06.webp",
+    "name": "수고하셨습니다"
+   },
+   {
+    "file": "series/pengpeng/anim/07.webp",
+    "name": "회의 중"
+   },
+   {
+    "file": "series/pengpeng/anim/08.webp",
+    "name": "커피 수혈"
+   },
+   {
+    "file": "series/pengpeng/anim/09.webp",
+    "name": "월요병"
+   },
+   {
+    "file": "series/pengpeng/anim/10.webp",
+    "name": "금요일이다!"
+   },
+   {
+    "file": "series/pengpeng/anim/11.webp",
+    "name": "칼퇴"
+   },
+   {
+    "file": "series/pengpeng/anim/12.webp",
+    "name": "보고서 완료"
+   },
+   {
+    "file": "series/pengpeng/anim/13.webp",
+    "name": "멘붕"
+   },
+   {
+    "file": "series/pengpeng/anim/14.webp",
+    "name": "반려합니다"
+   },
+   {
+    "file": "series/pengpeng/anim/15.webp",
+    "name": "퇴근각"
+   },
+   {
+    "file": "series/pengpeng/anim/16.webp",
+    "name": "점심 뭐 먹지"
+   },
+   {
+    "file": "series/pengpeng/anim/17.webp",
+    "name": "야근..."
+   },
+   {
+    "file": "series/pengpeng/anim/18.webp",
+    "name": "월급날"
+   },
+   {
+    "file": "series/pengpeng/anim/19.webp",
+    "name": "주말 최고"
+   },
+   {
+    "file": "series/pengpeng/anim/20.webp",
+    "name": "확인 부탁드려요"
+   },
+   {
+    "file": "series/pengpeng/anim/21.webp",
+    "name": "파이팅!"
+   },
+   {
+    "file": "series/pengpeng/anim/22.webp",
+    "name": "자리 비움"
+   },
+   {
+    "file": "series/pengpeng/anim/23.webp",
+    "name": "오늘도 무사히"
+   },
+   {
+    "file": "series/pengpeng/anim/24.webp",
+    "name": "내일 봐요"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/pengpeng/still/01.png",
+    "name": "출근 싫어"
+   },
+   {
+    "file": "series/pengpeng/still/02.png",
+    "name": "넵!"
+   },
+   {
+    "file": "series/pengpeng/still/03.png",
+    "name": "넵넵넵"
+   },
+   {
+    "file": "series/pengpeng/still/04.png",
+    "name": "확인했습니다"
+   },
+   {
+    "file": "series/pengpeng/still/05.png",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/pengpeng/still/06.png",
+    "name": "수고하셨습니다"
+   },
+   {
+    "file": "series/pengpeng/still/07.png",
+    "name": "회의 중"
+   },
+   {
+    "file": "series/pengpeng/still/08.png",
+    "name": "커피 수혈"
+   },
+   {
+    "file": "series/pengpeng/still/09.png",
+    "name": "월요병"
+   },
+   {
+    "file": "series/pengpeng/still/10.png",
+    "name": "금요일이다!"
+   },
+   {
+    "file": "series/pengpeng/still/11.png",
+    "name": "칼퇴"
+   },
+   {
+    "file": "series/pengpeng/still/12.png",
+    "name": "보고서 완료"
+   },
+   {
+    "file": "series/pengpeng/still/13.png",
+    "name": "멘붕"
+   },
+   {
+    "file": "series/pengpeng/still/14.png",
+    "name": "반려합니다"
+   },
+   {
+    "file": "series/pengpeng/still/15.png",
+    "name": "퇴근각"
+   },
+   {
+    "file": "series/pengpeng/still/16.png",
+    "name": "점심 뭐 먹지"
+   },
+   {
+    "file": "series/pengpeng/still/17.png",
+    "name": "야근..."
+   },
+   {
+    "file": "series/pengpeng/still/18.png",
+    "name": "월급날"
+   },
+   {
+    "file": "series/pengpeng/still/19.png",
+    "name": "주말 최고"
+   },
+   {
+    "file": "series/pengpeng/still/20.png",
+    "name": "확인 부탁드려요"
+   },
+   {
+    "file": "series/pengpeng/still/21.png",
+    "name": "파이팅!"
+   },
+   {
+    "file": "series/pengpeng/still/22.png",
+    "name": "자리 비움"
+   },
+   {
+    "file": "series/pengpeng/still/23.png",
+    "name": "오늘도 무사히"
+   },
+   {
+    "file": "series/pengpeng/still/24.png",
+    "name": "내일 봐요"
+   }
+  ],
+  "messengers": "downloads/messengers/pengpeng-messengers.zip"
+ },
+ {
+  "id": "piyak",
+  "title": "삐약이",
+  "desc": "눈망울에 별이 뜨는 순정만화 병아리 삐약이. 드라마 같은 대사를 명조체와 반짝이, 장미, 꽃잎 효과로 꾸몄어요.",
+  "style": "90년대 순정만화 · 스크린톤 · 반짝이 효과",
+  "anim": [
+   {
+    "file": "series/piyak/anim/01.webp",
+    "name": "설레..."
+   },
+   {
+    "file": "series/piyak/anim/02.webp",
+    "name": "운명이야"
+   },
+   {
+    "file": "series/piyak/anim/03.webp",
+    "name": "심장이 뛰어"
+   },
+   {
+    "file": "series/piyak/anim/04.webp",
+    "name": "나 지금 반짝?"
+   },
+   {
+    "file": "series/piyak/anim/05.webp",
+    "name": "눈물이 나..."
+   },
+   {
+    "file": "series/piyak/anim/06.webp",
+    "name": "그대여"
+   },
+   {
+    "file": "series/piyak/anim/07.webp",
+    "name": "흥, 관심 없어"
+   },
+   {
+    "file": "series/piyak/anim/08.webp",
+    "name": "다 계획이 있어"
+   },
+   {
+    "file": "series/piyak/anim/09.webp",
+    "name": "미모 열일 중"
+   },
+   {
+    "file": "series/piyak/anim/10.webp",
+    "name": "우아하게"
+   },
+   {
+    "file": "series/piyak/anim/11.webp",
+    "name": "충격...!"
+   },
+   {
+    "file": "series/piyak/anim/12.webp",
+    "name": "이건 꿈이야"
+   },
+   {
+    "file": "series/piyak/anim/13.webp",
+    "name": "날 잊지 마"
+   },
+   {
+    "file": "series/piyak/anim/14.webp",
+    "name": "고백할게"
+   },
+   {
+    "file": "series/piyak/anim/15.webp",
+    "name": "두고 봐!"
+   },
+   {
+    "file": "series/piyak/anim/16.webp",
+    "name": "질투 나"
+   },
+   {
+    "file": "series/piyak/anim/17.webp",
+    "name": "반해버렸어"
+   },
+   {
+    "file": "series/piyak/anim/18.webp",
+    "name": "고독해"
+   },
+   {
+    "file": "series/piyak/anim/19.webp",
+    "name": "장미 받아"
+   },
+   {
+    "file": "series/piyak/anim/20.webp",
+    "name": "빛이 나"
+   },
+   {
+    "file": "series/piyak/anim/21.webp",
+    "name": "엇갈린 운명"
+   },
+   {
+    "file": "series/piyak/anim/22.webp",
+    "name": "멈춰줘 시간아"
+   },
+   {
+    "file": "series/piyak/anim/23.webp",
+    "name": "꿈에서 만나"
+   },
+   {
+    "file": "series/piyak/anim/24.webp",
+    "name": "다음 화에 계속"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/piyak/still/01.png",
+    "name": "설레..."
+   },
+   {
+    "file": "series/piyak/still/02.png",
+    "name": "운명이야"
+   },
+   {
+    "file": "series/piyak/still/03.png",
+    "name": "심장이 뛰어"
+   },
+   {
+    "file": "series/piyak/still/04.png",
+    "name": "나 지금 반짝?"
+   },
+   {
+    "file": "series/piyak/still/05.png",
+    "name": "눈물이 나..."
+   },
+   {
+    "file": "series/piyak/still/06.png",
+    "name": "그대여"
+   },
+   {
+    "file": "series/piyak/still/07.png",
+    "name": "흥, 관심 없어"
+   },
+   {
+    "file": "series/piyak/still/08.png",
+    "name": "다 계획이 있어"
+   },
+   {
+    "file": "series/piyak/still/09.png",
+    "name": "미모 열일 중"
+   },
+   {
+    "file": "series/piyak/still/10.png",
+    "name": "우아하게"
+   },
+   {
+    "file": "series/piyak/still/11.png",
+    "name": "충격...!"
+   },
+   {
+    "file": "series/piyak/still/12.png",
+    "name": "이건 꿈이야"
+   },
+   {
+    "file": "series/piyak/still/13.png",
+    "name": "날 잊지 마"
+   },
+   {
+    "file": "series/piyak/still/14.png",
+    "name": "고백할게"
+   },
+   {
+    "file": "series/piyak/still/15.png",
+    "name": "두고 봐!"
+   },
+   {
+    "file": "series/piyak/still/16.png",
+    "name": "질투 나"
+   },
+   {
+    "file": "series/piyak/still/17.png",
+    "name": "반해버렸어"
+   },
+   {
+    "file": "series/piyak/still/18.png",
+    "name": "고독해"
+   },
+   {
+    "file": "series/piyak/still/19.png",
+    "name": "장미 받아"
+   },
+   {
+    "file": "series/piyak/still/20.png",
+    "name": "빛이 나"
+   },
+   {
+    "file": "series/piyak/still/21.png",
+    "name": "엇갈린 운명"
+   },
+   {
+    "file": "series/piyak/still/22.png",
+    "name": "멈춰줘 시간아"
+   },
+   {
+    "file": "series/piyak/still/23.png",
+    "name": "꿈에서 만나"
+   },
+   {
+    "file": "series/piyak/still/24.png",
+    "name": "다음 화에 계속"
+   }
+  ],
+  "messengers": "downloads/messengers/piyak-messengers.zip"
+ },
+ {
+  "id": "malpung",
+  "title": "말풍선 답장콘",
+  "desc": "메신저 말풍선 모양 그대로 답장하는 글씨 이모티콘. '...' 입력 중 표시 뒤에 말풍선이 톡 튀어나오고, 읽음 숫자 1이 사라져요.",
+  "style": "텍스트힙 · 말풍선 8종 · 입력 중 애니메이션",
+  "anim": [
+   {
+    "file": "series/malpung/anim/01.webp",
+    "name": "넵"
+   },
+   {
+    "file": "series/malpung/anim/02.webp",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/malpung/anim/03.webp",
+    "name": "지금 감!"
+   },
+   {
+    "file": "series/malpung/anim/04.webp",
+    "name": "헐 대박"
+   },
+   {
+    "file": "series/malpung/anim/05.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/malpung/anim/06.webp",
+    "name": "잠깐만"
+   },
+   {
+    "file": "series/malpung/anim/07.webp",
+    "name": "ㅋㅋㅋ"
+   },
+   {
+    "file": "series/malpung/anim/08.webp",
+    "name": "미안해ㅠ"
+   },
+   {
+    "file": "series/malpung/anim/09.webp",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/malpung/anim/10.webp",
+    "name": "밥 먹자"
+   },
+   {
+    "file": "series/malpung/anim/11.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/malpung/anim/12.webp",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/malpung/anim/13.webp",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/malpung/anim/14.webp",
+    "name": "굿모닝"
+   },
+   {
+    "file": "series/malpung/anim/15.webp",
+    "name": "진짜?"
+   },
+   {
+    "file": "series/malpung/anim/16.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/malpung/anim/17.webp",
+    "name": "오키 도키"
+   },
+   {
+    "file": "series/malpung/anim/18.webp",
+    "name": "축하해!!"
+   },
+   {
+    "file": "series/malpung/anim/19.webp",
+    "name": "5분만"
+   },
+   {
+    "file": "series/malpung/anim/20.webp",
+    "name": "응응"
+   },
+   {
+    "file": "series/malpung/anim/21.webp",
+    "name": "어디야?"
+   },
+   {
+    "file": "series/malpung/anim/22.webp",
+    "name": "칭찬해"
+   },
+   {
+    "file": "series/malpung/anim/23.webp",
+    "name": "집 가고 싶다"
+   },
+   {
+    "file": "series/malpung/anim/24.webp",
+    "name": "내일 봐!"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/malpung/still/01.png",
+    "name": "넵"
+   },
+   {
+    "file": "series/malpung/still/02.png",
+    "name": "ㅇㅋ"
+   },
+   {
+    "file": "series/malpung/still/03.png",
+    "name": "지금 감!"
+   },
+   {
+    "file": "series/malpung/still/04.png",
+    "name": "헐 대박"
+   },
+   {
+    "file": "series/malpung/still/05.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/malpung/still/06.png",
+    "name": "잠깐만"
+   },
+   {
+    "file": "series/malpung/still/07.png",
+    "name": "ㅋㅋㅋ"
+   },
+   {
+    "file": "series/malpung/still/08.png",
+    "name": "미안해ㅠ"
+   },
+   {
+    "file": "series/malpung/still/09.png",
+    "name": "뭐해?"
+   },
+   {
+    "file": "series/malpung/still/10.png",
+    "name": "밥 먹자"
+   },
+   {
+    "file": "series/malpung/still/11.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/malpung/still/12.png",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/malpung/still/13.png",
+    "name": "잘 자"
+   },
+   {
+    "file": "series/malpung/still/14.png",
+    "name": "굿모닝"
+   },
+   {
+    "file": "series/malpung/still/15.png",
+    "name": "진짜?"
+   },
+   {
+    "file": "series/malpung/still/16.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/malpung/still/17.png",
+    "name": "오키 도키"
+   },
+   {
+    "file": "series/malpung/still/18.png",
+    "name": "축하해!!"
+   },
+   {
+    "file": "series/malpung/still/19.png",
+    "name": "5분만"
+   },
+   {
+    "file": "series/malpung/still/20.png",
+    "name": "응응"
+   },
+   {
+    "file": "series/malpung/still/21.png",
+    "name": "어디야?"
+   },
+   {
+    "file": "series/malpung/still/22.png",
+    "name": "칭찬해"
+   },
+   {
+    "file": "series/malpung/still/23.png",
+    "name": "집 가고 싶다"
+   },
+   {
+    "file": "series/malpung/still/24.png",
+    "name": "내일 봐!"
+   }
+  ],
+  "messengers": "downloads/messengers/malpung-messengers.zip"
+ },
+ {
   "id": "bposong27",
   "title": "뽀송이 2027 양띠 새해",
   "desc": "2027년 정미년은 양띠 해! 아기 양 뽀송이가 연말·새해 인사를 건네요. 눈, 폭죽, 꽃가루가 흩날려요.",
