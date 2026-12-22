@@ -1,5 +1,813 @@
 [
  {
+  "id": "kungkung",
+  "title": "아기공룡 쿵쿵이",
+  "desc": "쿵쿵 걸어다니는 아기 공룡 쿵쿵이와 알 친구. 아이들이 좋아하는 어흥 리액션.",
+  "style": "아기 공룡 · 파스텔 민트 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/kungkung/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kungkung/anim/02.webp",
+    "name": "쿵쿵!"
+   },
+   {
+    "file": "series/kungkung/anim/03.webp",
+    "name": "어흥"
+   },
+   {
+    "file": "series/kungkung/anim/04.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kungkung/anim/05.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kungkung/anim/06.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kungkung/anim/07.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/kungkung/anim/08.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/kungkung/anim/09.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kungkung/anim/10.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kungkung/anim/11.webp",
+    "name": "놀자!"
+   },
+   {
+    "file": "series/kungkung/anim/12.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/kungkung/anim/13.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/kungkung/anim/14.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/kungkung/anim/15.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/kungkung/anim/16.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/kungkung/anim/17.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kungkung/anim/18.webp",
+    "name": "부끄부끄"
+   },
+   {
+    "file": "series/kungkung/anim/19.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/kungkung/anim/20.webp",
+    "name": "알겠어!"
+   },
+   {
+    "file": "series/kungkung/anim/21.webp",
+    "name": "화났어"
+   },
+   {
+    "file": "series/kungkung/anim/22.webp",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/kungkung/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kungkung/anim/24.webp",
+    "name": "내일 봐"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kungkung/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kungkung/still/02.png",
+    "name": "쿵쿵!"
+   },
+   {
+    "file": "series/kungkung/still/03.png",
+    "name": "어흥"
+   },
+   {
+    "file": "series/kungkung/still/04.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kungkung/still/05.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kungkung/still/06.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kungkung/still/07.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/kungkung/still/08.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/kungkung/still/09.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kungkung/still/10.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kungkung/still/11.png",
+    "name": "놀자!"
+   },
+   {
+    "file": "series/kungkung/still/12.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/kungkung/still/13.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/kungkung/still/14.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/kungkung/still/15.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/kungkung/still/16.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/kungkung/still/17.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kungkung/still/18.png",
+    "name": "부끄부끄"
+   },
+   {
+    "file": "series/kungkung/still/19.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/kungkung/still/20.png",
+    "name": "알겠어!"
+   },
+   {
+    "file": "series/kungkung/still/21.png",
+    "name": "화났어"
+   },
+   {
+    "file": "series/kungkung/still/22.png",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/kungkung/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kungkung/still/24.png",
+    "name": "내일 봐"
+   }
+  ]
+ },
+ {
+  "id": "fruits",
+  "title": "과일방울 삼총사",
+  "desc": "딸기·바나나·포도 아기 과일 삼총사. 상큼달콤한 리액션.",
+  "style": "과일 캐릭터 · 상큼 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/fruits/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/fruits/anim/02.webp",
+    "name": "상큼하게!"
+   },
+   {
+    "file": "series/fruits/anim/03.webp",
+    "name": "달콤해"
+   },
+   {
+    "file": "series/fruits/anim/04.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/fruits/anim/05.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/fruits/anim/06.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/fruits/anim/07.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/fruits/anim/08.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/fruits/anim/09.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/fruits/anim/10.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/fruits/anim/11.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/fruits/anim/12.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/fruits/anim/13.webp",
+    "name": "맛있겠다"
+   },
+   {
+    "file": "series/fruits/anim/14.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/fruits/anim/15.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/fruits/anim/16.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/fruits/anim/17.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/fruits/anim/18.webp",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/fruits/anim/19.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/fruits/anim/20.webp",
+    "name": "좋아!"
+   },
+   {
+    "file": "series/fruits/anim/21.webp",
+    "name": "싫어"
+   },
+   {
+    "file": "series/fruits/anim/22.webp",
+    "name": "히잉"
+   },
+   {
+    "file": "series/fruits/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/fruits/anim/24.webp",
+    "name": "바이바이"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/fruits/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/fruits/still/02.png",
+    "name": "상큼하게!"
+   },
+   {
+    "file": "series/fruits/still/03.png",
+    "name": "달콤해"
+   },
+   {
+    "file": "series/fruits/still/04.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/fruits/still/05.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/fruits/still/06.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/fruits/still/07.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/fruits/still/08.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/fruits/still/09.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/fruits/still/10.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/fruits/still/11.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/fruits/still/12.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/fruits/still/13.png",
+    "name": "맛있겠다"
+   },
+   {
+    "file": "series/fruits/still/14.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/fruits/still/15.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/fruits/still/16.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/fruits/still/17.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/fruits/still/18.png",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/fruits/still/19.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/fruits/still/20.png",
+    "name": "좋아!"
+   },
+   {
+    "file": "series/fruits/still/21.png",
+    "name": "싫어"
+   },
+   {
+    "file": "series/fruits/still/22.png",
+    "name": "히잉"
+   },
+   {
+    "file": "series/fruits/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/fruits/still/24.png",
+    "name": "바이바이"
+   }
+  ]
+ },
+ {
+  "id": "byeolkong",
+  "title": "우주꼬마 별콩",
+  "desc": "말랑한 우주복 아기 우주인 별콩이와 초승달 친구 달이. 반짝반짝 꿈나라 인사.",
+  "style": "우주 · 몽환 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/byeolkong/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/byeolkong/anim/02.webp",
+    "name": "반짝!"
+   },
+   {
+    "file": "series/byeolkong/anim/03.webp",
+    "name": "우주 최고"
+   },
+   {
+    "file": "series/byeolkong/anim/04.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/byeolkong/anim/05.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/byeolkong/anim/06.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/byeolkong/anim/07.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/byeolkong/anim/08.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/byeolkong/anim/09.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/byeolkong/anim/10.webp",
+    "name": "같이 가자"
+   },
+   {
+    "file": "series/byeolkong/anim/11.webp",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/byeolkong/anim/12.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/byeolkong/anim/13.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/byeolkong/anim/14.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/byeolkong/anim/15.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/byeolkong/anim/16.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/byeolkong/anim/17.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/byeolkong/anim/18.webp",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/byeolkong/anim/19.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/byeolkong/anim/20.webp",
+    "name": "알겠어"
+   },
+   {
+    "file": "series/byeolkong/anim/21.webp",
+    "name": "멍~"
+   },
+   {
+    "file": "series/byeolkong/anim/22.webp",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/byeolkong/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/byeolkong/anim/24.webp",
+    "name": "좋은 꿈 꿔"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/byeolkong/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/byeolkong/still/02.png",
+    "name": "반짝!"
+   },
+   {
+    "file": "series/byeolkong/still/03.png",
+    "name": "우주 최고"
+   },
+   {
+    "file": "series/byeolkong/still/04.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/byeolkong/still/05.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/byeolkong/still/06.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/byeolkong/still/07.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/byeolkong/still/08.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/byeolkong/still/09.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/byeolkong/still/10.png",
+    "name": "같이 가자"
+   },
+   {
+    "file": "series/byeolkong/still/11.png",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/byeolkong/still/12.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/byeolkong/still/13.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/byeolkong/still/14.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/byeolkong/still/15.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/byeolkong/still/16.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/byeolkong/still/17.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/byeolkong/still/18.png",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/byeolkong/still/19.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/byeolkong/still/20.png",
+    "name": "알겠어"
+   },
+   {
+    "file": "series/byeolkong/still/21.png",
+    "name": "멍~"
+   },
+   {
+    "file": "series/byeolkong/still/22.png",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/byeolkong/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/byeolkong/still/24.png",
+    "name": "좋은 꿈 꿔"
+   }
+  ]
+ },
+ {
+  "id": "goraego",
+  "title": "아기고래 고래고래",
+  "desc": "하트 물줄기를 뿜는 아기 고래와 꼬마 물고기 친구. 시원하고 포근한 바다 인사.",
+  "style": "바다 · 아쿠아 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/goraego/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/goraego/anim/02.webp",
+    "name": "첨벙!"
+   },
+   {
+    "file": "series/goraego/anim/03.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/goraego/anim/04.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/goraego/anim/05.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/goraego/anim/06.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/goraego/anim/07.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/goraego/anim/08.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/goraego/anim/09.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/goraego/anim/10.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/goraego/anim/11.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/goraego/anim/12.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/goraego/anim/13.webp",
+    "name": "배불러"
+   },
+   {
+    "file": "series/goraego/anim/14.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/goraego/anim/15.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/goraego/anim/16.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/goraego/anim/17.webp",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/goraego/anim/18.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/goraego/anim/19.webp",
+    "name": "알겠어"
+   },
+   {
+    "file": "series/goraego/anim/20.webp",
+    "name": "시원해"
+   },
+   {
+    "file": "series/goraego/anim/21.webp",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/goraego/anim/22.webp",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/goraego/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/goraego/anim/24.webp",
+    "name": "내일 봐"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/goraego/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/goraego/still/02.png",
+    "name": "첨벙!"
+   },
+   {
+    "file": "series/goraego/still/03.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/goraego/still/04.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/goraego/still/05.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/goraego/still/06.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/goraego/still/07.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/goraego/still/08.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/goraego/still/09.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/goraego/still/10.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/goraego/still/11.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/goraego/still/12.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/goraego/still/13.png",
+    "name": "배불러"
+   },
+   {
+    "file": "series/goraego/still/14.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/goraego/still/15.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/goraego/still/16.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/goraego/still/17.png",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/goraego/still/18.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/goraego/still/19.png",
+    "name": "알겠어"
+   },
+   {
+    "file": "series/goraego/still/20.png",
+    "name": "시원해"
+   },
+   {
+    "file": "series/goraego/still/21.png",
+    "name": "엉엉"
+   },
+   {
+    "file": "series/goraego/still/22.png",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/goraego/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/goraego/still/24.png",
+    "name": "내일 봐"
+   }
+  ]
+ },
+ {
   "id": "cookie2",
   "title": "쿠키와 마롱 2",
   "desc": "쿠키와 마롱의 두 번째 이야기. 존댓말 인사부터 두근두근 설렘, 꿀잠 인사까지.",
