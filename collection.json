@@ -1,5 +1,813 @@
 [
  {
+  "id": "cookie2",
+  "title": "쿠키와 마롱 2",
+  "desc": "쿠키와 마롱의 두 번째 이야기. 존댓말 인사부터 두근두근 설렘, 꿀잠 인사까지.",
+  "style": "일본 팬시 캐릭터풍 · 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/cookie2/anim/01.webp",
+    "name": "반가워"
+   },
+   {
+    "file": "series/cookie2/anim/02.webp",
+    "name": "오늘 뭐해?"
+   },
+   {
+    "file": "series/cookie2/anim/03.webp",
+    "name": "산책 가자"
+   },
+   {
+    "file": "series/cookie2/anim/04.webp",
+    "name": "커피 한잔"
+   },
+   {
+    "file": "series/cookie2/anim/05.webp",
+    "name": "고생했어"
+   },
+   {
+    "file": "series/cookie2/anim/06.webp",
+    "name": "응원할게"
+   },
+   {
+    "file": "series/cookie2/anim/07.webp",
+    "name": "넌 할 수 있어"
+   },
+   {
+    "file": "series/cookie2/anim/08.webp",
+    "name": "쉬어가자"
+   },
+   {
+    "file": "series/cookie2/anim/09.webp",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/cookie2/anim/10.webp",
+    "name": "고마워요"
+   },
+   {
+    "file": "series/cookie2/anim/11.webp",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/cookie2/anim/12.webp",
+    "name": "네네"
+   },
+   {
+    "file": "series/cookie2/anim/13.webp",
+    "name": "좋아요"
+   },
+   {
+    "file": "series/cookie2/anim/14.webp",
+    "name": "싫어요"
+   },
+   {
+    "file": "series/cookie2/anim/15.webp",
+    "name": "몰라몰라"
+   },
+   {
+    "file": "series/cookie2/anim/16.webp",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/cookie2/anim/17.webp",
+    "name": "설렌다"
+   },
+   {
+    "file": "series/cookie2/anim/18.webp",
+    "name": "꽃 선물"
+   },
+   {
+    "file": "series/cookie2/anim/19.webp",
+    "name": "칭찬해"
+   },
+   {
+    "file": "series/cookie2/anim/20.webp",
+    "name": "미안해요"
+   },
+   {
+    "file": "series/cookie2/anim/21.webp",
+    "name": "보고 싶었어"
+   },
+   {
+    "file": "series/cookie2/anim/22.webp",
+    "name": "기분 좋아"
+   },
+   {
+    "file": "series/cookie2/anim/23.webp",
+    "name": "꿀잠 자"
+   },
+   {
+    "file": "series/cookie2/anim/24.webp",
+    "name": "좋은 꿈 꿔"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/cookie2/still/01.png",
+    "name": "반가워"
+   },
+   {
+    "file": "series/cookie2/still/02.png",
+    "name": "오늘 뭐해?"
+   },
+   {
+    "file": "series/cookie2/still/03.png",
+    "name": "산책 가자"
+   },
+   {
+    "file": "series/cookie2/still/04.png",
+    "name": "커피 한잔"
+   },
+   {
+    "file": "series/cookie2/still/05.png",
+    "name": "고생했어"
+   },
+   {
+    "file": "series/cookie2/still/06.png",
+    "name": "응원할게"
+   },
+   {
+    "file": "series/cookie2/still/07.png",
+    "name": "넌 할 수 있어"
+   },
+   {
+    "file": "series/cookie2/still/08.png",
+    "name": "쉬어가자"
+   },
+   {
+    "file": "series/cookie2/still/09.png",
+    "name": "안아줄게"
+   },
+   {
+    "file": "series/cookie2/still/10.png",
+    "name": "고마워요"
+   },
+   {
+    "file": "series/cookie2/still/11.png",
+    "name": "감사합니다"
+   },
+   {
+    "file": "series/cookie2/still/12.png",
+    "name": "네네"
+   },
+   {
+    "file": "series/cookie2/still/13.png",
+    "name": "좋아요"
+   },
+   {
+    "file": "series/cookie2/still/14.png",
+    "name": "싫어요"
+   },
+   {
+    "file": "series/cookie2/still/15.png",
+    "name": "몰라몰라"
+   },
+   {
+    "file": "series/cookie2/still/16.png",
+    "name": "두근두근"
+   },
+   {
+    "file": "series/cookie2/still/17.png",
+    "name": "설렌다"
+   },
+   {
+    "file": "series/cookie2/still/18.png",
+    "name": "꽃 선물"
+   },
+   {
+    "file": "series/cookie2/still/19.png",
+    "name": "칭찬해"
+   },
+   {
+    "file": "series/cookie2/still/20.png",
+    "name": "미안해요"
+   },
+   {
+    "file": "series/cookie2/still/21.png",
+    "name": "보고 싶었어"
+   },
+   {
+    "file": "series/cookie2/still/22.png",
+    "name": "기분 좋아"
+   },
+   {
+    "file": "series/cookie2/still/23.png",
+    "name": "꿀잠 자"
+   },
+   {
+    "file": "series/cookie2/still/24.png",
+    "name": "좋은 꿈 꿔"
+   }
+  ]
+ },
+ {
+  "id": "ribbon",
+  "title": "딸기냥 룰루",
+  "desc": "딸기 핀을 꽂은 복숭앗빛 아기 고양이 룰루와 하늘색 곰돌이 쿠쿠. 달콤한 팬시 감성으로 건네는 다정한 인사.",
+  "style": "팬시 캐릭터풍 · 딸기 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/ribbon/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/ribbon/anim/02.webp",
+    "name": "반가워"
+   },
+   {
+    "file": "series/ribbon/anim/03.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/ribbon/anim/04.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ribbon/anim/05.webp",
+    "name": "좋아"
+   },
+   {
+    "file": "series/ribbon/anim/06.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ribbon/anim/07.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/ribbon/anim/08.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/ribbon/anim/09.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/ribbon/anim/10.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/ribbon/anim/11.webp",
+    "name": "생일 축하해"
+   },
+   {
+    "file": "series/ribbon/anim/12.webp",
+    "name": "놀자"
+   },
+   {
+    "file": "series/ribbon/anim/13.webp",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/ribbon/anim/14.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/ribbon/anim/15.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/ribbon/anim/16.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/ribbon/anim/17.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/ribbon/anim/18.webp",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ribbon/anim/19.webp",
+    "name": "오늘도 수고했어"
+   },
+   {
+    "file": "series/ribbon/anim/20.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/ribbon/anim/21.webp",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/ribbon/anim/22.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/ribbon/anim/23.webp",
+    "name": "응!"
+   },
+   {
+    "file": "series/ribbon/anim/24.webp",
+    "name": "바이바이"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/ribbon/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/ribbon/still/02.png",
+    "name": "반가워"
+   },
+   {
+    "file": "series/ribbon/still/03.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/ribbon/still/04.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/ribbon/still/05.png",
+    "name": "좋아"
+   },
+   {
+    "file": "series/ribbon/still/06.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/ribbon/still/07.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/ribbon/still/08.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/ribbon/still/09.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/ribbon/still/10.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/ribbon/still/11.png",
+    "name": "생일 축하해"
+   },
+   {
+    "file": "series/ribbon/still/12.png",
+    "name": "놀자"
+   },
+   {
+    "file": "series/ribbon/still/13.png",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/ribbon/still/14.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/ribbon/still/15.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/ribbon/still/16.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/ribbon/still/17.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/ribbon/still/18.png",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/ribbon/still/19.png",
+    "name": "오늘도 수고했어"
+   },
+   {
+    "file": "series/ribbon/still/20.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/ribbon/still/21.png",
+    "name": "부끄러워"
+   },
+   {
+    "file": "series/ribbon/still/22.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/ribbon/still/23.png",
+    "name": "응!"
+   },
+   {
+    "file": "series/ribbon/still/24.png",
+    "name": "바이바이"
+   }
+  ]
+ },
+ {
+  "id": "monggeul",
+  "title": "몽글이와 도토",
+  "desc": "구름처럼 몽글몽글한 아기 양 몽글이와 도토리를 꼭 안은 아기 다람쥐 도토. 포근하게 건네는 위로와 인사.",
+  "style": "일본 라인 스티커풍 · 몽글몽글 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/monggeul/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/monggeul/anim/02.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/monggeul/anim/03.webp",
+    "name": "몽글몽글"
+   },
+   {
+    "file": "series/monggeul/anim/04.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/monggeul/anim/05.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/monggeul/anim/06.webp",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/monggeul/anim/07.webp",
+    "name": "힘내"
+   },
+   {
+    "file": "series/monggeul/anim/08.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/monggeul/anim/09.webp",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/monggeul/anim/10.webp",
+    "name": "신난다"
+   },
+   {
+    "file": "series/monggeul/anim/11.webp",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/monggeul/anim/12.webp",
+    "name": "배불러"
+   },
+   {
+    "file": "series/monggeul/anim/13.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/monggeul/anim/14.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/monggeul/anim/15.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/monggeul/anim/16.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/monggeul/anim/17.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/monggeul/anim/18.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/monggeul/anim/19.webp",
+    "name": "포근해"
+   },
+   {
+    "file": "series/monggeul/anim/20.webp",
+    "name": "웃어봐"
+   },
+   {
+    "file": "series/monggeul/anim/21.webp",
+    "name": "응응"
+   },
+   {
+    "file": "series/monggeul/anim/22.webp",
+    "name": "히잉"
+   },
+   {
+    "file": "series/monggeul/anim/23.webp",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/monggeul/anim/24.webp",
+    "name": "오늘도 수고했어"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/monggeul/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/monggeul/still/02.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/monggeul/still/03.png",
+    "name": "몽글몽글"
+   },
+   {
+    "file": "series/monggeul/still/04.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/monggeul/still/05.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/monggeul/still/06.png",
+    "name": "괜찮아"
+   },
+   {
+    "file": "series/monggeul/still/07.png",
+    "name": "힘내"
+   },
+   {
+    "file": "series/monggeul/still/08.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/monggeul/still/09.png",
+    "name": "같이 놀자"
+   },
+   {
+    "file": "series/monggeul/still/10.png",
+    "name": "신난다"
+   },
+   {
+    "file": "series/monggeul/still/11.png",
+    "name": "냠냠"
+   },
+   {
+    "file": "series/monggeul/still/12.png",
+    "name": "배불러"
+   },
+   {
+    "file": "series/monggeul/still/13.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/monggeul/still/14.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/monggeul/still/15.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/monggeul/still/16.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/monggeul/still/17.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/monggeul/still/18.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/monggeul/still/19.png",
+    "name": "포근해"
+   },
+   {
+    "file": "series/monggeul/still/20.png",
+    "name": "웃어봐"
+   },
+   {
+    "file": "series/monggeul/still/21.png",
+    "name": "응응"
+   },
+   {
+    "file": "series/monggeul/still/22.png",
+    "name": "히잉"
+   },
+   {
+    "file": "series/monggeul/still/23.png",
+    "name": "기다릴게"
+   },
+   {
+    "file": "series/monggeul/still/24.png",
+    "name": "오늘도 수고했어"
+   }
+  ]
+ },
+ {
+  "id": "kongi",
+  "title": "콩이와 꽥이",
+  "desc": "꼬리가 복슬복슬한 아기 여우 콩이와 꽥꽥 아기 오리 꽥이. 콩콩 뛰고 꽥꽥 웃는 귀여운 단짝.",
+  "style": "일본 팬시 캐릭터풍 · 귤빛 파스텔 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/kongi/anim/01.webp",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kongi/anim/02.webp",
+    "name": "반가워"
+   },
+   {
+    "file": "series/kongi/anim/03.webp",
+    "name": "콩콩!"
+   },
+   {
+    "file": "series/kongi/anim/04.webp",
+    "name": "꽥!"
+   },
+   {
+    "file": "series/kongi/anim/05.webp",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kongi/anim/06.webp",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kongi/anim/07.webp",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kongi/anim/08.webp",
+    "name": "힘내자"
+   },
+   {
+    "file": "series/kongi/anim/09.webp",
+    "name": "괜찮아?"
+   },
+   {
+    "file": "series/kongi/anim/10.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kongi/anim/11.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kongi/anim/12.webp",
+    "name": "놀자!"
+   },
+   {
+    "file": "series/kongi/anim/13.webp",
+    "name": "신나!"
+   },
+   {
+    "file": "series/kongi/anim/14.webp",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/kongi/anim/15.webp",
+    "name": "배고파"
+   },
+   {
+    "file": "series/kongi/anim/16.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/kongi/anim/17.webp",
+    "name": "잘자"
+   },
+   {
+    "file": "series/kongi/anim/18.webp",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kongi/anim/19.webp",
+    "name": "부끄부끄"
+   },
+   {
+    "file": "series/kongi/anim/20.webp",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/kongi/anim/21.webp",
+    "name": "알겠어!"
+   },
+   {
+    "file": "series/kongi/anim/22.webp",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/kongi/anim/23.webp",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kongi/anim/24.webp",
+    "name": "내일 봐"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/kongi/still/01.png",
+    "name": "안녕"
+   },
+   {
+    "file": "series/kongi/still/02.png",
+    "name": "반가워"
+   },
+   {
+    "file": "series/kongi/still/03.png",
+    "name": "콩콩!"
+   },
+   {
+    "file": "series/kongi/still/04.png",
+    "name": "꽥!"
+   },
+   {
+    "file": "series/kongi/still/05.png",
+    "name": "고마워"
+   },
+   {
+    "file": "series/kongi/still/06.png",
+    "name": "사랑해"
+   },
+   {
+    "file": "series/kongi/still/07.png",
+    "name": "최고야"
+   },
+   {
+    "file": "series/kongi/still/08.png",
+    "name": "힘내자"
+   },
+   {
+    "file": "series/kongi/still/09.png",
+    "name": "괜찮아?"
+   },
+   {
+    "file": "series/kongi/still/10.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/kongi/still/11.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/kongi/still/12.png",
+    "name": "놀자!"
+   },
+   {
+    "file": "series/kongi/still/13.png",
+    "name": "신나!"
+   },
+   {
+    "file": "series/kongi/still/14.png",
+    "name": "맛있다"
+   },
+   {
+    "file": "series/kongi/still/15.png",
+    "name": "배고파"
+   },
+   {
+    "file": "series/kongi/still/16.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/kongi/still/17.png",
+    "name": "잘자"
+   },
+   {
+    "file": "series/kongi/still/18.png",
+    "name": "보고 싶어"
+   },
+   {
+    "file": "series/kongi/still/19.png",
+    "name": "부끄부끄"
+   },
+   {
+    "file": "series/kongi/still/20.png",
+    "name": "깜짝!"
+   },
+   {
+    "file": "series/kongi/still/21.png",
+    "name": "알겠어!"
+   },
+   {
+    "file": "series/kongi/still/22.png",
+    "name": "쉬자"
+   },
+   {
+    "file": "series/kongi/still/23.png",
+    "name": "토닥토닥"
+   },
+   {
+    "file": "series/kongi/still/24.png",
+    "name": "내일 봐"
+   }
+  ]
+ },
+ {
   "id": "mochi2",
   "title": "모찌와 후추 2",
   "desc": "모찌와 후추의 두 번째 이야기. 출근, 퇴근, 삐짐, 화해, 생일과 연말 인사까지 매일 쓰는 말들.",
