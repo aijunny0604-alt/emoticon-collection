@@ -1,5 +1,207 @@
 [
  {
+  "id": "mochi2",
+  "title": "모찌와 후추 2",
+  "desc": "모찌와 후추의 두 번째 이야기. 출근, 퇴근, 삐짐, 화해, 생일과 연말 인사까지 매일 쓰는 말들.",
+  "style": "일본 라인 스티커풍 · 손그림 선 · 통통 튀는 애니메이션",
+  "anim": [
+   {
+    "file": "series/mochi2/anim/01.webp",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/mochi2/anim/02.webp",
+    "name": "출근 중"
+   },
+   {
+    "file": "series/mochi2/anim/03.webp",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/mochi2/anim/04.webp",
+    "name": "피곤해"
+   },
+   {
+    "file": "series/mochi2/anim/05.webp",
+    "name": "졸려"
+   },
+   {
+    "file": "series/mochi2/anim/06.webp",
+    "name": "오늘도 고생했어"
+   },
+   {
+    "file": "series/mochi2/anim/07.webp",
+    "name": "넌 최고야"
+   },
+   {
+    "file": "series/mochi2/anim/08.webp",
+    "name": "괜찮아 괜찮아"
+   },
+   {
+    "file": "series/mochi2/anim/09.webp",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/mochi2/anim/10.webp",
+    "name": "기다렸어"
+   },
+   {
+    "file": "series/mochi2/anim/11.webp",
+    "name": "어디야?"
+   },
+   {
+    "file": "series/mochi2/anim/12.webp",
+    "name": "지금 갈게"
+   },
+   {
+    "file": "series/mochi2/anim/13.webp",
+    "name": "웃겨 ㅋㅋ"
+   },
+   {
+    "file": "series/mochi2/anim/14.webp",
+    "name": "헐"
+   },
+   {
+    "file": "series/mochi2/anim/15.webp",
+    "name": "진짜?"
+   },
+   {
+    "file": "series/mochi2/anim/16.webp",
+    "name": "대박"
+   },
+   {
+    "file": "series/mochi2/anim/17.webp",
+    "name": "미안해"
+   },
+   {
+    "file": "series/mochi2/anim/18.webp",
+    "name": "화났어"
+   },
+   {
+    "file": "series/mochi2/anim/19.webp",
+    "name": "삐짐"
+   },
+   {
+    "file": "series/mochi2/anim/20.webp",
+    "name": "화해하자"
+   },
+   {
+    "file": "series/mochi2/anim/21.webp",
+    "name": "축하해"
+   },
+   {
+    "file": "series/mochi2/anim/22.webp",
+    "name": "생일 축하해"
+   },
+   {
+    "file": "series/mochi2/anim/23.webp",
+    "name": "메리크리스마스"
+   },
+   {
+    "file": "series/mochi2/anim/24.webp",
+    "name": "새해 복 많이 받아"
+   }
+  ],
+  "still": [
+   {
+    "file": "series/mochi2/still/01.png",
+    "name": "좋은 아침"
+   },
+   {
+    "file": "series/mochi2/still/02.png",
+    "name": "출근 중"
+   },
+   {
+    "file": "series/mochi2/still/03.png",
+    "name": "퇴근!"
+   },
+   {
+    "file": "series/mochi2/still/04.png",
+    "name": "피곤해"
+   },
+   {
+    "file": "series/mochi2/still/05.png",
+    "name": "졸려"
+   },
+   {
+    "file": "series/mochi2/still/06.png",
+    "name": "오늘도 고생했어"
+   },
+   {
+    "file": "series/mochi2/still/07.png",
+    "name": "넌 최고야"
+   },
+   {
+    "file": "series/mochi2/still/08.png",
+    "name": "괜찮아 괜찮아"
+   },
+   {
+    "file": "series/mochi2/still/09.png",
+    "name": "같이 있자"
+   },
+   {
+    "file": "series/mochi2/still/10.png",
+    "name": "기다렸어"
+   },
+   {
+    "file": "series/mochi2/still/11.png",
+    "name": "어디야?"
+   },
+   {
+    "file": "series/mochi2/still/12.png",
+    "name": "지금 갈게"
+   },
+   {
+    "file": "series/mochi2/still/13.png",
+    "name": "웃겨 ㅋㅋ"
+   },
+   {
+    "file": "series/mochi2/still/14.png",
+    "name": "헐"
+   },
+   {
+    "file": "series/mochi2/still/15.png",
+    "name": "진짜?"
+   },
+   {
+    "file": "series/mochi2/still/16.png",
+    "name": "대박"
+   },
+   {
+    "file": "series/mochi2/still/17.png",
+    "name": "미안해"
+   },
+   {
+    "file": "series/mochi2/still/18.png",
+    "name": "화났어"
+   },
+   {
+    "file": "series/mochi2/still/19.png",
+    "name": "삐짐"
+   },
+   {
+    "file": "series/mochi2/still/20.png",
+    "name": "화해하자"
+   },
+   {
+    "file": "series/mochi2/still/21.png",
+    "name": "축하해"
+   },
+   {
+    "file": "series/mochi2/still/22.png",
+    "name": "생일 축하해"
+   },
+   {
+    "file": "series/mochi2/still/23.png",
+    "name": "메리크리스마스"
+   },
+   {
+    "file": "series/mochi2/still/24.png",
+    "name": "새해 복 많이 받아"
+   }
+  ]
+ },
+ {
   "id": "mochi",
   "title": "모찌와 후추",
   "desc": "찹쌀떡처럼 하얀 아기곰 모찌와 회색 아기 고양이 후추. 작고 말랑한 일본 스티커 감성으로 울고 웃는 일상.",
